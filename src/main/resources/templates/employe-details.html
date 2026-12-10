@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Fiche employé')}"></head>
+<body>
+<div class="app">
+    <aside th:replace="~{fragments/layout :: sidebar('employes')}"></aside>
+
+    <main class="contenu">
+        <div class="entete">
+            <div class="employe-cellule">
+                <div class="avatar" style="width:52px;height:52px;font-size:1.1rem" th:text="${employe.initiales}">AB</div>
+                <div>
+                    <h1 th:text="${employe.nomComplet}">Nom Prénom</h1>
+                    <p class="sous-titre">
+                        <span th:text="${employe.matEmp}">EMP0001</span> ·
+                        <span class="badge" th:classappend="'badge-' + ${employe.statutAffiche.name()}"
+                              th:text="${employe.statutAffiche.libelle}">Nouveau</span>
+                    </p>
+                </div>
+            </div>
+            <div class="actions">
+                <a class="btn secondaire" th:href="@{/employes-en-attente}">&larr; Retour à la liste</a>
+                <form th:if="${employe.statutAffiche.name() != 'VALIDE'}"
+                      th:action="@{/employes-en-attente/{m}/valider(m=${employe.matEmp})}" method="post">
+                    <button type="submit" class="btn succes">✓ Valider le dossier</button>
+                </form>
+                <form th:action="@{/employes-en-attente/{m}/supprimer(m=${employe.matEmp})}" method="post"
+                      onsubmit="return confirm('Supprimer définitivement cet employé ?');">
+                    <button type="submit" class="btn danger">Supprimer</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Formulaire de modification -->
+        <form th:action="@{/employes-en-attente/{m}(m=${employe.matEmp})}" th:object="${employe}" method="post">
+            <th:block th:replace="~{fragments/employe-form :: champs}"></th:block>
+            <div class="actions" style="margin-bottom:1.5rem">
+                <button type="submit" class="btn">Enregistrer les modifications</button>
+            </div>
+        </form>
+
+        <!-- Enfants (lecture seule) -->
+        <div class="carte">
+            <h2>Enfants</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                    <tr>
+                        <th>Rang</th><th>Nom</th><th>Date de naissance</th><th>Niveau scolaire</th>
+                        <th>Emploi</th><th>Handicapé</th><th>Pris en charge</th><th>Non boursier</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr th:if="${#lists.isEmpty(enfants)}">
+                        <td colspan="8" class="vide">Aucun enfant enregistré.</td>
+                    </tr>
+                    <tr th:each="enf : ${enfants}">
+                        <td th:text="${enf.rang}">1</td>
+                        <td th:text="${enf.nomEnf}">Nom</td>
+                        <td th:text="${enf.datNais != null} ? ${#temporals.format(enf.datNais, 'dd/MM/yyyy')} : '-'">-</td>
+                        <td th:text="${enf.nivScol}">-</td>
+                        <td th:text="${enf.emploi}">-</td>
+                        <td th:text="${enf.enducap} ? 'Oui' : 'Non'">Non</td>
+                        <td th:text="${enf.priseCharge} ? 'Oui' : 'Non'">Non</td>
+                        <td th:text="${enf.nonBoursier} ? 'Oui' : 'Non'">Non</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Expériences (lecture seule) -->
+        <div class="carte">
+            <h2>Expériences professionnelles</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                    <tr><th>Poste</th><th>Lieu</th><th>Du</th><th>Au</th></tr>
+                    </thead>
+                    <tbody>
+                    <tr th:if="${#lists.isEmpty(experiences)}">
+                        <td colspan="4" class="vide">Aucune expérience enregistrée.</td>
+                    </tr>
+                    <tr th:each="exp : ${experiences}">
+                        <td th:text="${exp.poste}">Poste</td>
+                        <td th:text="${exp.lieu}">-</td>
+                        <td th:text="${exp.dateDebut != null} ? ${#temporals.format(exp.dateDebut, 'dd/MM/yyyy')} : '-'">-</td>
+                        <td th:text="${exp.dateFin != null} ? ${#temporals.format(exp.dateFin, 'dd/MM/yyyy')} : 'En cours'">-</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+</div>
+</body>
+</html>

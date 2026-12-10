@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Ajouter un employé')}"></head>
+<body>
+<div class="app">
+    <aside th:replace="~{fragments/layout :: sidebar('ajouter')}"></aside>
+
+    <main class="contenu">
+        <div class="entete">
+            <div>
+                <h1>Ajouter un employé</h1>
+                <p class="sous-titre">Les champs marqués d'un <span class="obligatoire" style="color:var(--danger)">*</span> sont obligatoires.</p>
+            </div>
+            <a class="btn secondaire" th:href="@{/employes-en-attente}">&larr; Retour à la liste</a>
+        </div>
+
+        <div class="message erreur" th:if="${erreurFormulaire}" th:text="${erreurFormulaire}"></div>
+
+        <form th:action="@{/employes-en-attente/ajouter}" th:object="${employe}" method="post">
+
+            <th:block th:replace="~{fragments/employe-form :: champs}"></th:block>
+
+            <!-- Enfants -->
+            <div class="carte">
+                <div class="entete" style="margin-bottom:1rem">
+                    <h2 style="margin:0">Enfants</h2>
+                    <button type="button" class="btn petit secondaire" data-ajouter-ligne="enfants">+ Ajouter un enfant</button>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                        <tr>
+                            <th>Nom</th><th>Date de naissance</th><th>Niveau scolaire</th><th>Rang</th>
+                            <th>Emploi</th><th>Handicapé</th><th>Pris en charge</th><th>Non boursier</th><th></th>
+                        </tr>
+                        </thead>
+                        <tbody id="enfants"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Expériences -->
+            <div class="carte">
+                <div class="entete" style="margin-bottom:1rem">
+                    <h2 style="margin:0">Expériences professionnelles</h2>
+                    <button type="button" class="btn petit secondaire" data-ajouter-ligne="experiences">+ Ajouter une expérience</button>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                        <tr><th>Poste</th><th>Lieu</th><th>Date de début</th><th>Date de fin</th><th></th></tr>
+                        </thead>
+                        <tbody id="experiences"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button type="submit" class="btn">Enregistrer l'employé</button>
+                <a class="btn secondaire" th:href="@{/employes-en-attente}">Annuler</a>
+            </div>
+        </form>
+    </main>
+</div>
+
+<!-- Modèles de lignes, clonés par employe-form.js -->
+<template id="modele-enfants">
+    <tr class="ligne-dynamique">
+        <td><input type="text" name="enfantNom" maxlength="150" placeholder="Nom de l'enfant"></td>
+        <td><input type="date" name="enfantDatNais"></td>
+        <td><input type="text" name="enfantNivScol" maxlength="100"></td>
+        <td><input type="number" name="enfantRang" min="1" style="width:80px"></td>
+        <td><input type="text" name="enfantEmploi" maxlength="150"></td>
+        <!-- Chaque case à cocher est doublée d'un champ caché "true"/"false"
+             pour que les listes envoyées gardent le même index que enfantNom -->
+        <td class="case"><input type="checkbox" data-cible="enfantEnducap"><input type="hidden" name="enfantEnducap" value="false"></td>
+        <td class="case"><input type="checkbox" data-cible="enfantPriseCharge"><input type="hidden" name="enfantPriseCharge" value="false"></td>
+        <td class="case"><input type="checkbox" data-cible="enfantNonBoursier"><input type="hidden" name="enfantNonBoursier" value="false"></td>
+        <td><button type="button" class="btn petit danger" data-supprimer-ligne>✕</button></td>
+    </tr>
+</template>
+
+<template id="modele-experiences">
+    <tr class="ligne-dynamique">
+        <td><input type="text" name="expPoste" maxlength="150" placeholder="Poste occupé"></td>
+        <td><input type="text" name="expLieu" maxlength="150"></td>
+        <td><input type="date" name="expDatDeb"></td>
+        <td><input type="date" name="expDatFin"></td>
+        <td><button type="button" class="btn petit danger" data-supprimer-ligne>✕</button></td>
+    </tr>
+</template>
+
+<script th:src="@{/js/employe-form.js}"></script>
+</body>
+</html>

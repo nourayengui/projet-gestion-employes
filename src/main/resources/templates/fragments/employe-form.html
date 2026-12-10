@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<!--
+    Champs du formulaire "employé", partagés entre l'écran d'ajout
+    et l'écran de détails / modification.
+    À inclure à l'intérieur d'un <form th:object="${employe}">.
+-->
+<body>
+<th:block th:fragment="champs">
+
+    <!-- Identité -->
+    <div class="carte">
+        <h2>Identité</h2>
+        <div class="form-grille">
+            <div class="champ">
+                <label for="matEmp">Matricule</label>
+                <input type="text" id="matEmp" th:field="*{matEmp}" readonly>
+            </div>
+            <div class="champ">
+                <label for="nom">Nom <span class="obligatoire">*</span></label>
+                <input type="text" id="nom" th:field="*{nom}" maxlength="150" required>
+            </div>
+            <div class="champ">
+                <label for="prenom">Prénom <span class="obligatoire">*</span></label>
+                <input type="text" id="prenom" th:field="*{prenom}" maxlength="150" required>
+            </div>
+            <div class="champ">
+                <label for="sexe">Sexe</label>
+                <select id="sexe" th:field="*{sexe}">
+                    <option value="">--</option>
+                    <option value="M">Homme</option>
+                    <option value="F">Femme</option>
+                </select>
+            </div>
+            <div class="champ">
+                <label for="dateNaissance">Date de naissance</label>
+                <input type="date" id="dateNaissance" th:field="*{dateNaissance}">
+            </div>
+            <div class="champ">
+                <label for="lieuNaissance">Lieu de naissance</label>
+                <input type="text" id="lieuNaissance" th:field="*{lieuNaissance}" maxlength="150">
+            </div>
+            <div class="champ">
+                <label for="nationalite">Nationalité</label>
+                <input type="text" id="nationalite" th:field="*{nationalite}" maxlength="50">
+            </div>
+            <div class="champ">
+                <label for="situationMatrimoniale">Situation familiale</label>
+                <select id="situationMatrimoniale" th:field="*{situationMatrimoniale}">
+                    <option value="">--</option>
+                    <option value="C">Célibataire</option>
+                    <option value="M">Marié(e)</option>
+                    <option value="D">Divorcé(e)</option>
+                    <option value="V">Veuf / Veuve</option>
+                </select>
+            </div>
+            <div class="champ">
+                <label for="nombreEnfants">Nombre d'enfants</label>
+                <input type="number" id="nombreEnfants" th:field="*{nombreEnfants}" min="0">
+            </div>
+            <div class="champ">
+                <label for="cin">N° CIN</label>
+                <input type="text" id="cin" th:field="*{cin}" maxlength="10">
+            </div>
+            <div class="champ">
+                <label for="dateCin">Date CIN</label>
+                <input type="date" id="dateCin" th:field="*{dateCin}">
+            </div>
+        </div>
+    </div>
+
+    <!-- Coordonnées -->
+    <div class="carte">
+        <h2>Coordonnées</h2>
+        <div class="form-grille">
+            <div class="champ">
+                <label for="adresse">Adresse</label>
+                <input type="text" id="adresse" th:field="*{adresse}" maxlength="100">
+            </div>
+            <div class="champ">
+                <label for="ville">Ville</label>
+                <input type="text" id="ville" th:field="*{ville}" maxlength="100">
+            </div>
+            <div class="champ">
+                <label for="codePostal">Code postal</label>
+                <input type="text" id="codePostal" th:field="*{codePostal}" maxlength="10">
+            </div>
+            <div class="champ">
+                <label for="email">Email</label>
+                <input type="email" id="email" th:field="*{email}" maxlength="150">
+            </div>
+            <div class="champ">
+                <label for="telPortable">Téléphone portable <span class="obligatoire">*</span></label>
+                <input type="tel" id="telPortable" th:field="*{telPortable}" maxlength="30" required>
+            </div>
+            <div class="champ">
+                <label for="telFixe">Téléphone fixe</label>
+                <input type="tel" id="telFixe" th:field="*{telFixe}" maxlength="30">
+            </div>
+        </div>
+    </div>
+
+    <!-- Informations professionnelles -->
+    <div class="carte">
+        <h2>Informations professionnelles</h2>
+        <div class="form-grille">
+            <div class="champ">
+                <label for="matSer">Service</label>
+                <input type="text" id="matSer" th:field="*{matSer}" list="listeServices">
+                <datalist id="listeServices">
+                    <option th:each="s : ${services}" th:value="${s}"></option>
+                </datalist>
+            </div>
+            <div class="champ">
+                <label for="codQual">Qualification</label>
+                <input type="text" id="codQual" th:field="*{codQual}" maxlength="150" list="listeQualifs">
+                <datalist id="listeQualifs">
+                    <option th:each="qu : ${qualifications}" th:value="${qu}"></option>
+                </datalist>
+            </div>
+            <div class="champ">
+                <label for="categ">Catégorie</label>
+                <input type="text" id="categ" th:field="*{categ}" maxlength="15">
+            </div>
+            <div class="champ">
+                <label for="echelon">Échelon</label>
+                <input type="text" id="echelon" th:field="*{echelon}" maxlength="15">
+            </div>
+            <div class="champ">
+                <label for="dateEmbauche">Date d'embauche</label>
+                <input type="date" id="dateEmbauche" th:field="*{dateEmbauche}">
+            </div>
+            <div class="champ">
+                <label for="numCnss">N° CNSS</label>
+                <input type="text" id="numCnss" th:field="*{numCnss}" maxlength="15">
+            </div>
+            <div class="champ">
+                <label for="dateCnss">Date CNSS</label>
+                <input type="date" id="dateCnss" th:field="*{dateCnss}">
+            </div>
+            <div class="champ">
+                <label for="statut">Statut du dossier</label>
+                <select id="statut" th:field="*{statut}">
+                    <option th:each="st : ${statuts}"
+                            th:value="${st}" th:text="${st.libelle}"></option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+</th:block>
+</body>
+</html>

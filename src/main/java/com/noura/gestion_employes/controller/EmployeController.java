@@ -72,7 +72,6 @@ public class EmployeController {
 
         model.addAttribute("page", resultat);
         model.addAttribute("employes", resultat.getContent());
-        model.addAttribute("statuts", StatutEmploye.values());
         ajouterListesDeroulantes(model);
 
         // Cartes statistiques
@@ -198,6 +197,7 @@ public class EmployeController {
     private void ajouterListesDeroulantes(Model model) {
         model.addAttribute("services", employeService.listeServices());
         model.addAttribute("qualifications", employeService.listeQualifications());
+        model.addAttribute("statuts", StatutEmploye.values());
     }
 
     private boolean champsObligatoiresManquants(Employe e) {

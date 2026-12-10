@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Employés en attente')}"></head>
+<body>
+<div class="app">
+    <aside th:replace="~{fragments/layout :: sidebar('employes')}"></aside>
+
+    <main class="contenu">
+        <div class="entete">
+            <div>
+                <h1>Employés en attente</h1>
+                <p class="sous-titre">Suivi et validation des dossiers des employés.</p>
+            </div>
+            <a class="btn" th:href="@{/employes-en-attente/ajouter}">➕ Ajouter un employé</a>
+        </div>
+
+        <!-- Messages de confirmation -->
+        <div class="message succes" th:if="${param.valide}">Le dossier a été validé avec succès.</div>
+        <div class="message succes" th:if="${param.supprime}">L'employé a été supprimé.</div>
+
+        <!-- Cartes statistiques -->
+        <div class="stats">
+            <div class="stat">
+                <div class="valeur" th:text="${totalEnAttente}">0</div>
+                <div class="libelle">Total des dossiers</div>
+            </div>
+            <div class="stat succes">
+                <div class="valeur" th:text="${nouveauxAujourdHui}">0</div>
+                <div class="libelle">Nouveaux aujourd'hui</div>
+            </div>
+            <div class="stat danger">
+                <div class="valeur" th:text="${enAttentePlusDe7Jours}">0</div>
+                <div class="libelle">En attente depuis plus de 7 jours</div>
+            </div>
+            <div class="stat">
+                <div class="valeur" th:text="${totalCeMois}">0</div>
+                <div class="libelle">Embauchés ce mois</div>
+            </div>
+        </div>
+
+        <!-- Filtres -->
+        <div class="carte">
+            <form class="filtres" th:action="@{/employes-en-attente}" method="get">
+                <div class="champ">
+                    <label for="q">Recherche</label>
+                    <input type="search" id="q" name="q" placeholder="Nom ou prénom..." th:value="${filtreQ}">
+                </div>
+                <div class="champ">
+                    <label for="matSer">Service</label>
+                    <select id="matSer" name="matSer">
+                        <option value="">Tous</option>
+                        <option th:each="s : ${services}" th:value="${s}" th:text="${s}"
+                                th:selected="${s == filtreMatSer}"></option>
+                    </select>
+                </div>
+                <div class="champ">
+                    <label for="codQual">Qualification</label>
+                    <select id="codQual" name="codQual">
+                        <option value="">Toutes</option>
+                        <option th:each="qu : ${qualifications}" th:value="${qu}" th:text="${qu}"
+                                th:selected="${qu == filtreCodQual}"></option>
+                    </select>
+                </div>
+                <div class="champ">
+                    <label for="dateEmbauche">Date d'embauche</label>
+                    <input type="date" id="dateEmbauche" name="dateEmbauche" th:value="${filtreDate}">
+                </div>
+                <div class="champ">
+                    <label for="statut">Statut</label>
+                    <select id="statut" name="statut">
+                        <option value="">Tous</option>
+                        <option th:each="st : ${statuts}" th:value="${st}" th:text="${st.libelle}"
+                                th:selected="${st == filtreStatut}"></option>
+                    </select>
+                </div>
+                <div class="actions">
+                    <button type="submit" class="btn">Filtrer</button>
+                    <a class="btn secondaire" th:href="@{/employes-en-attente}">Réinitialiser</a>
+                </div>
+            </form>
+        </div>
+
+        <!-- Tableau des employés -->
+        <div class="carte">
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                    <tr>
+                        <th>Employé</th>
+                        <th>Matricule</th>
+                        <th>Service</th>
+                        <th>Qualification</th>
+                        <th>Date d'embauche</th>
+                        <th>Attente</th>
+                        <th>Statut</th>
+                        <th>Actions</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr th:if="${#lists.isEmpty(employes)}">
+                        <td colspan="8" class="vide">Aucun employé ne correspond aux critères.</td>
+                    </tr>
+                    <tr th:each="e : ${employes}">
+                        <td>
+                            <div class="employe-cellule">
+                                <div class="avatar" th:text="${e.initiales}">AB</div>
+                                <div>
+                                    <strong th:text="${e.nomComplet}">Nom Prénom</strong><br>
+                                    <small th:text="${e.email}">email</small>
+                                </div>
+                            </div>
+                        </td>
+                        <td th:text="${e.matEmp}">EMP0001</td>
+                        <td th:text="${e.matSer}">-</td>
+                        <td th:text="${e.codQual}">-</td>
+                        <td th:text="${e.dateEmbauche != null} ? ${#temporals.format(e.dateEmbauche, 'dd/MM/yyyy')} : '-'">-</td>
+                        <td th:text="${e.enAttenteDepuisJours} + ' j'">0 j</td>
+                        <td>
+                            <span class="badge" th:classappend="'badge-' + ${e.statutAffiche.name()}"
+                                  th:text="${e.statutAffiche.libelle}">Nouveau</span>
+                        </td>
+                        <td>
+                            <div class="actions">
+                                <a class="btn petit secondaire" th:href="@{/employes-en-attente/{m}(m=${e.matEmp})}">Voir</a>
+                                <form th:if="${e.statutAffiche.name() != 'VALIDE'}"
+                                      th:action="@{/employes-en-attente/{m}/valider(m=${e.matEmp})}" method="post">
+                                    <button type="submit" class="btn petit succes">Valider</button>
+                                </form>
+                                <form th:action="@{/employes-en-attente/{m}/supprimer(m=${e.matEmp})}" method="post"
+                                      onsubmit="return confirm('Supprimer cet employé ?');">
+                                    <button type="submit" class="btn petit danger">Supprimer</button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Pagination (conserve les filtres) -->
+            <div class="pagination" th:if="${page.totalPages > 0}">
+                <div th:text="'Page ' + ${page.number + 1} + ' sur ' + ${page.totalPages} + ' — ' + ${page.totalElements} + ' employé(s)'"></div>
+                <div class="pages">
+                    <a th:if="${page.hasPrevious()}"
+                       th:href="@{/employes-en-attente(page=${page.number - 1}, q=${filtreQ}, matSer=${filtreMatSer}, codQual=${filtreCodQual}, dateEmbauche=${filtreDate}, statut=${filtreStatut})}">&laquo;</a>
+                    <th:block th:each="i : ${#numbers.sequence(0, page.totalPages - 1)}">
+                        <span th:if="${i == page.number}" class="courante" th:text="${i + 1}">1</span>
+                        <a th:if="${i != page.number}"
+                           th:href="@{/employes-en-attente(page=${i}, q=${filtreQ}, matSer=${filtreMatSer}, codQual=${filtreCodQual}, dateEmbauche=${filtreDate}, statut=${filtreStatut})}"
+                           th:text="${i + 1}">2</a>
+                    </th:block>
+                    <a th:if="${page.hasNext()}"
+                       th:href="@{/employes-en-attente(page=${page.number + 1}, q=${filtreQ}, matSer=${filtreMatSer}, codQual=${filtreCodQual}, dateEmbauche=${filtreDate}, statut=${filtreStatut})}">&raquo;</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+</body>
+</html>

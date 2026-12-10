@@ -1,0 +1,355 @@
+/* ==========================================================
+   Gestion des employés - feuille de style principale
+   ========================================================== */
+
+:root {
+    --primaire: #1f4e79;
+    --primaire-clair: #2e6ca8;
+    --fond: #f4f6fa;
+    --carte: #ffffff;
+    --texte: #1f2933;
+    --texte-doux: #6b7785;
+    --bordure: #e1e6ed;
+    --succes: #1e8e5a;
+    --alerte: #d9822b;
+    --danger: #c0392b;
+    --rayon: 10px;
+    --ombre: 0 2px 10px rgba(31, 78, 121, 0.08);
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    background: var(--fond);
+    color: var(--texte);
+    font-size: 15px;
+}
+
+a { color: var(--primaire-clair); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------- Mise en page : barre latérale + contenu ---------- */
+
+.app { display: flex; min-height: 100vh; }
+
+.sidebar {
+    width: 240px;
+    flex-shrink: 0;
+    background: var(--primaire);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem 1rem;
+}
+
+.sidebar .logo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    padding: 0 .5rem;
+}
+
+.sidebar nav a {
+    display: block;
+    color: rgba(255, 255, 255, .85);
+    padding: .7rem .8rem;
+    border-radius: 8px;
+    margin-bottom: .25rem;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.actif {
+    background: rgba(255, 255, 255, .12);
+    color: #fff;
+    text-decoration: none;
+}
+
+.sidebar .bas { margin-top: auto; font-size: .85rem; opacity: .9; }
+.sidebar .bas form { margin-top: .5rem; }
+
+.contenu { flex: 1; padding: 2rem; min-width: 0; }
+
+.entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.entete h1 { margin: 0; font-size: 1.6rem; }
+.entete .sous-titre { color: var(--texte-doux); margin: .25rem 0 0; }
+
+/* ---------- Cartes ---------- */
+
+.carte {
+    background: var(--carte);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.carte h2 { margin-top: 0; font-size: 1.1rem; color: var(--primaire); }
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat {
+    background: var(--carte);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    padding: 1.1rem 1.3rem;
+    border-left: 4px solid var(--primaire-clair);
+}
+
+.stat .valeur { font-size: 1.9rem; font-weight: 700; }
+.stat .libelle { color: var(--texte-doux); font-size: .9rem; }
+.stat.succes { border-color: var(--succes); }
+.stat.alerte { border-color: var(--alerte); }
+.stat.danger { border-color: var(--danger); }
+
+.grille-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 1.5rem;
+}
+
+.graphique { position: relative; height: 280px; }
+
+/* ---------- Menu d'accueil ---------- */
+
+.tuiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 1.25rem;
+}
+
+.tuile {
+    background: var(--carte);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    padding: 1.75rem 1.5rem;
+    color: var(--texte);
+    transition: transform .15s, box-shadow .15s;
+}
+
+.tuile:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(31, 78, 121, .15);
+    text-decoration: none;
+}
+
+.tuile .icone { font-size: 2rem; }
+.tuile h3 { margin: .6rem 0 .3rem; color: var(--primaire); }
+.tuile p { margin: 0; color: var(--texte-doux); font-size: .9rem; }
+
+/* ---------- Formulaires ---------- */
+
+.form-grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem 1.25rem;
+}
+
+.champ { display: flex; flex-direction: column; gap: .35rem; }
+.champ label { font-size: .85rem; font-weight: 600; color: var(--texte-doux); }
+.champ .obligatoire { color: var(--danger); }
+
+input[type=text], input[type=email], input[type=tel], input[type=date],
+input[type=number], input[type=password], input[type=search], select {
+    width: 100%;
+    padding: .55rem .7rem;
+    border: 1px solid var(--bordure);
+    border-radius: 7px;
+    font: inherit;
+    background: #fff;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--primaire-clair);
+    box-shadow: 0 0 0 3px rgba(46, 108, 168, .15);
+}
+
+input[readonly] { background: #f0f2f5; color: var(--texte-doux); }
+
+.filtres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    align-items: flex-end;
+}
+
+.filtres .champ { min-width: 170px; flex: 1; }
+
+.actions { display: flex; gap: .6rem; flex-wrap: wrap; align-items: center; }
+.actions form { margin: 0; }
+
+/* ---------- Boutons ---------- */
+
+.btn {
+    display: inline-block;
+    padding: .55rem 1.1rem;
+    border-radius: 7px;
+    border: 1px solid transparent;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    background: var(--primaire);
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn:hover { background: var(--primaire-clair); text-decoration: none; }
+.btn.secondaire { background: #fff; color: var(--primaire); border-color: var(--bordure); }
+.btn.secondaire:hover { background: var(--fond); }
+.btn.succes { background: var(--succes); }
+.btn.danger { background: var(--danger); }
+.btn.petit { padding: .3rem .65rem; font-size: .85rem; }
+.btn.lien-blanc { background: transparent; border-color: rgba(255,255,255,.4); width: 100%; }
+
+/* ---------- Tableaux ---------- */
+
+.table-wrap { overflow-x: auto; }
+
+table { width: 100%; border-collapse: collapse; }
+
+th, td {
+    padding: .7rem .75rem;
+    text-align: left;
+    border-bottom: 1px solid var(--bordure);
+    vertical-align: middle;
+}
+
+th {
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+    color: var(--texte-doux);
+    background: #f8fafc;
+}
+
+tbody tr:hover { background: #f8fafc; }
+
+.employe-cellule { display: flex; align-items: center; gap: .65rem; }
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #dce8f5;
+    color: var(--primaire);
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: .85rem;
+    flex-shrink: 0;
+}
+
+.vide { text-align: center; color: var(--texte-doux); padding: 2rem; }
+
+/* ---------- Badges de statut ---------- */
+
+.badge {
+    display: inline-block;
+    padding: .2rem .6rem;
+    border-radius: 999px;
+    font-size: .78rem;
+    font-weight: 600;
+}
+
+.badge-NOUVEAU    { background: #e3eefb; color: #1f5fa8; }
+.badge-EN_COURS   { background: #fff3df; color: #a86412; }
+.badge-EN_ATTENTE { background: #fdebd3; color: #b4570f; }
+.badge-VALIDE     { background: #ddf4e8; color: #1e7a4d; }
+.badge-REJETE     { background: #fbe1df; color: #a8322a; }
+
+/* ---------- Messages ---------- */
+
+.message {
+    padding: .8rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.message.succes { background: #ddf4e8; color: #1e6b45; }
+.message.erreur { background: #fbe1df; color: #8f2a23; }
+.message.info { background: #e3eefb; color: #1f4e79; }
+
+/* ---------- Pagination ---------- */
+
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+    gap: .75rem;
+    color: var(--texte-doux);
+    font-size: .9rem;
+}
+
+.pagination .pages { display: flex; gap: .3rem; }
+
+.pagination .pages a,
+.pagination .pages span {
+    padding: .35rem .7rem;
+    border-radius: 6px;
+    border: 1px solid var(--bordure);
+    background: #fff;
+}
+
+.pagination .pages .courante { background: var(--primaire); color: #fff; border-color: var(--primaire); }
+
+/* ---------- Lignes dynamiques (enfants / expériences) ---------- */
+
+.ligne-dynamique td input,
+.ligne-dynamique td select { min-width: 110px; }
+
+.case { text-align: center; }
+
+/* ---------- Page de connexion ---------- */
+
+.page-login {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primaire) 0%, var(--primaire-clair) 100%);
+    padding: 1rem;
+}
+
+.boite-login {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, .2);
+    padding: 2.5rem 2.25rem;
+    width: 100%;
+    max-width: 400px;
+}
+
+.boite-login h1 { margin: 0 0 .3rem; color: var(--primaire); font-size: 1.5rem; }
+.boite-login p { margin: 0 0 1.5rem; color: var(--texte-doux); }
+.boite-login .champ { margin-bottom: 1rem; }
+.boite-login .btn { width: 100%; padding: .7rem; }
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 800px) {
+    .app { flex-direction: column; }
+    .sidebar { width: 100%; padding: 1rem; }
+    .sidebar .logo { margin-bottom: 1rem; }
+    .sidebar nav { display: flex; flex-wrap: wrap; gap: .25rem; }
+    .sidebar .bas { margin-top: 1rem; }
+    .contenu { padding: 1rem; }
+}

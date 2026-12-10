@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Accueil')}"></head>
+<body>
+<div class="app">
+    <aside th:replace="~{fragments/layout :: sidebar('menu')}"></aside>
+
+    <main class="contenu">
+        <div class="entete">
+            <div>
+                <h1>Bienvenue 👋</h1>
+                <p class="sous-titre">Choisissez un module pour commencer.</p>
+            </div>
+        </div>
+
+        <div class="tuiles">
+            <a class="tuile" th:href="@{/tableau-de-bord}">
+                <div class="icone">📊</div>
+                <h3>Tableau de bord</h3>
+                <p>Statistiques et graphiques sur l'ensemble des employés.</p>
+            </a>
+            <a class="tuile" th:href="@{/employes-en-attente}">
+                <div class="icone">📋</div>
+                <h3>Employés en attente</h3>
+                <p>Rechercher, filtrer, valider ou supprimer les dossiers.</p>
+            </a>
+            <a class="tuile" th:href="@{/employes-en-attente/ajouter}">
+                <div class="icone">➕</div>
+                <h3>Ajouter un employé</h3>
+                <p>Créer un dossier avec enfants et expériences.</p>
+            </a>
+        </div>
+    </main>
+</div>
+</body>
+</html>

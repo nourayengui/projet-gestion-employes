@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Connexion')}"></head>
+<body>
+<div class="page-login">
+    <div class="boite-login">
+        <h1>👥 Gestion des employés</h1>
+        <p>Connectez-vous pour accéder à l'application.</p>
+
+        <div class="message erreur" th:if="${param.error}">Identifiant ou mot de passe incorrect.</div>
+        <div class="message succes" th:if="${param.logout}">Vous avez été déconnecté.</div>
+
+        <form th:action="@{/login}" method="post">
+            <div class="champ">
+                <label for="username">Identifiant</label>
+                <input type="text" id="username" name="username" required autofocus>
+            </div>
+            <div class="champ">
+                <label for="password">Mot de passe</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit" class="btn">Se connecter</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>
