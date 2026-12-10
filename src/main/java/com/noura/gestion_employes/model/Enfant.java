@@ -5,6 +5,10 @@ import java.io.Serializable;
 import java.time.LocalDate;
 import java.util.Objects;
 
+/**
+ * Enfant d'un employé (table ENFANT_UNITE).
+ * Clé primaire composite : matricule de l'employé + nom de l'enfant.
+ */
 @Entity
 @Table(name = "ENFANT_UNITE")
 @IdClass(Enfant.EnfantId.class)

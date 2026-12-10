@@ -1,8 +1,12 @@
 package com.noura.gestion_employes.model;
 
-import jakarta.persistence.*;   //bech naaref les annotations @
+import jakarta.persistence.*;
 import java.time.LocalDate;
 
+/**
+ * Employé de l'unité (table EMPLOYER_UNITE).
+ * Les noms de colonnes reprennent ceux de la base SQL Server existante.
+ */
 @Entity
 @Table(name = "EMPLOYER_UNITE")
 public class Employe {

@@ -1,59 +1,50 @@
 package com.noura.gestion_employes.controller;
-import com.noura.gestion_employes.repository.EnfantRepository;
-import com.noura.gestion_employes.service.EmployeService;
-import org.springframework.beans.factory.annotation.Autowired;
+
+import com.noura.gestion_employes.dto.SerieDonnees;
+import com.noura.gestion_employes.service.StatistiqueService;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
+
 /**
- *
- * @author LOQ GAMING
+ * Page d'accueil (menu) et tableau de bord statistique.
  */
 @Controller
 public class DashboardController {
-    private final EmployeService employeService;
- //   private final EnfantRepository enfantRepository;
 
-    @Autowired
-    public DashboardController(EmployeService employeService ) {
-        this.employeService = employeService;
-       
+    private final StatistiqueService statistiqueService;
+
+    public DashboardController(StatistiqueService statistiqueService) {
+        this.statistiqueService = statistiqueService;
     }
-    
-    // La page d'accueil affiche le grand menu (landing page).
-    @GetMapping("/")
-    public String accueil() {
-        return "menu";
-    }
-    // Accessible aussi via /menu (utilise par les liens "<- Retour au menu"
-    // presents en haut de chaque page reelle de l'appli).
-    @GetMapping("/menu")
+
+    /** Page d'accueil : affiche le menu principal. */
+    @GetMapping({"/", "/menu"})
     public String menu() {
         return "menu";
     }
+
+    /** Tableau de bord : cartes statistiques + graphiques Chart.js. */
     @GetMapping("/tableau-de-bord")
     public String tableauDeBord(Model model) {
-        // ---- Cartes statistiques du haut ----
-        model.addAttribute("totalEmployes", employeService.totalEmployes());
-        model.addAttribute("totalEnAttente", employeService.totalEnAttente());
-        model.addAttribute("totalDepartements", employeService.totalDepartements());
-        model.addAttribute("nouveauxCeMois", employeService.totalCeMois());
-        // ---- Repartition par service (panneau existant) ----
-        EmployeService.SerieDonnees services = employeService.statsServices();
-        model.addAttribute("servicesLabels", services.getLabels());
-        model.addAttribute("servicesData", services.getData());
-        // ---- Graphe 1 : Hommes / Femmes ----
-        EmployeService.SerieDonnees sexe = employeService.statsSexe();
-        model.addAttribute("sexeLabels", sexe.getLabels());
-        model.addAttribute("sexeData", sexe.getData());
-        // ---- Graphe 2 : Repartition par qualification / poste ----
-        EmployeService.SerieDonnees qualifs = employeService.statsQualifications();
-        model.addAttribute("qualifsLabels", qualifs.getLabels());
-        model.addAttribute("qualifsData", qualifs.getData());
-        // ---- Graphe 3 : Employes selon nombre d'enfants ----
-        EmployeService.SerieDonnees enfants = employeService.statsNombreEnfants();
-        model.addAttribute("enfantsLabels", enfants.getLabels());
-        model.addAttribute("enfantsData", enfants.getData());
+        // Cartes statistiques du haut
+        model.addAttribute("totalEmployes", statistiqueService.totalEmployes());
+        model.addAttribute("totalEnAttente", statistiqueService.totalEnAttente());
+        model.addAttribute("totalDepartements", statistiqueService.totalDepartements());
+        model.addAttribute("nouveauxCeMois", statistiqueService.totalCeMois());
+
+        // Graphiques
+        ajouterSerie(model, "services", statistiqueService.statsServices());
+        ajouterSerie(model, "sexe", statistiqueService.statsSexe());
+        ajouterSerie(model, "qualifs", statistiqueService.statsQualifications());
+        ajouterSerie(model, "enfants", statistiqueService.statsNombreEnfants());
+
         return "tableau-de-bord";
+    }
+
+    /** Ajoute au modèle les attributs "{prefixe}Labels" et "{prefixe}Data" attendus par la vue. */
+    private void ajouterSerie(Model model, String prefixe, SerieDonnees serie) {
+        model.addAttribute(prefixe + "Labels", serie.getLabels());
+        model.addAttribute(prefixe + "Data", serie.getData());
     }
 }

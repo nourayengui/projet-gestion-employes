@@ -7,9 +7,13 @@ import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
 
-import java.util.List;
 import com.noura.gestion_employes.repository.UtilisateurRepository;
 
+import java.util.List;
+
+/**
+ * Charge un utilisateur depuis la table UTILISATEUR pour Spring Security.
+ */
 @Service
 public class CustomUserDetailsService implements UserDetailsService {
 

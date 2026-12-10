@@ -1,38 +1,58 @@
 package com.noura.gestion_employes.service;
 
+import com.noura.gestion_employes.exception.RessourceIntrouvableException;
 import com.noura.gestion_employes.model.Employe;
+import com.noura.gestion_employes.model.Enfant;
+import com.noura.gestion_employes.model.Experience;
 import com.noura.gestion_employes.model.StatutEmploye;
 import com.noura.gestion_employes.repository.EmployeRepository;
 import jakarta.persistence.criteria.Predicate;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.domain.Specification;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Optional;
 
+/**
+ * Logique métier liée aux employés : recherche, création, modification,
+ * validation et suppression des dossiers.
+ *
+ * <p>Les statistiques (cartes et graphiques) sont dans {@link StatistiqueService}.</p>
+ */
 @Service
 public class EmployeService {
 
-    private final EmployeRepository employeRepository;
+    /** Préfixe des matricules générés automatiquement (ex : EMP0001). */
+    private static final String PREFIXE_MATRICULE = "EMP";
 
-    @Autowired
-    public EmployeService(EmployeRepository employeRepository) {
+    private final EmployeRepository employeRepository;
+    private final EnfantService enfantService;
+    private final ExperienceService experienceService;
+
+    public EmployeService(EmployeRepository employeRepository,
+                          EnfantService enfantService,
+                          ExperienceService experienceService) {
         this.employeRepository = employeRepository;
+        this.enfantService = enfantService;
+        this.experienceService = experienceService;
     }
 
+    // ------------------------------------------------------------------
+    // Lecture
+    // ------------------------------------------------------------------
+
     /**
-     * Recherche paginee des employes avec filtres optionnels,
-     * correspondant aux filtres de l'ecran "Employes en attente".
-     * Le parametre "q" permet une recherche libre par nom ou prenom
-     * (utilise par la barre de recherche du header).
+     * Recherche paginée des employés avec filtres optionnels (écran
+     * "Employés en attente"). Le paramètre {@code q} permet une recherche
+     * libre par nom ou prénom (barre de recherche du header).
      */
+    @Transactional(readOnly = true)
     public Page<Employe> rechercher(String matSer, String codQual, LocalDate dateEmbauche,
-                                     StatutEmploye statut, String q, Pageable pageable) {
+                                    StatutEmploye statut, String q, Pageable pageable) {
         Specification<Employe> spec = (root, query, cb) -> {
             List<Predicate> predicates = new ArrayList<>();
             if (matSer != null && !matSer.isBlank()) {
@@ -59,193 +79,100 @@ public class EmployeService {
         return employeRepository.findAll(spec, pageable);
     }
 
-    public Optional<Employe> trouverParId(String matEmp) {
-        return employeRepository.findById(matEmp);
+    /** Retourne l'employé ou lève une {@link RessourceIntrouvableException}. */
+    @Transactional(readOnly = true)
+    public Employe trouverParId(String matEmp) {
+        return employeRepository.findById(matEmp)
+                .orElseThrow(() -> new RessourceIntrouvableException("Employé introuvable : " + matEmp));
     }
 
+    /** Valeurs distinctes des services (MATSER) pour les listes déroulantes. */
+    @Transactional(readOnly = true)
+    public List<String> listeServices() {
+        return employeRepository.findDistinctMatSer();
+    }
+
+    /** Valeurs distinctes des qualifications (CODQUAL) pour les listes déroulantes. */
+    @Transactional(readOnly = true)
+    public List<String> listeQualifications() {
+        return employeRepository.findDistinctCodQual();
+    }
+
+    // ------------------------------------------------------------------
+    // Écriture
+    // ------------------------------------------------------------------
+
+    /**
+     * Crée un nouvel employé avec ses enfants et ses expériences,
+     * dans une seule transaction (tout est enregistré, ou rien).
+     * Le matricule est toujours régénéré côté serveur.
+     */
+    @Transactional
+    public Employe creer(Employe employe, List<Enfant> enfants, List<Experience> experiences) {
+        if (employe.getDateEmbauche() == null) {
+            employe.setDateEmbauche(LocalDate.now());
+        }
+        if (employe.getStatut() == null) {
+            employe.setStatut(StatutEmploye.NOUVEAU);
+        }
+        employe.setMatEmp(genererProchainMatricule());
+
+        // 1) L'employé d'abord : enfants et expériences référencent son MATEMP
+        Employe enregistre = enregistrer(employe);
+
+        // 2) Puis ses enfants et expériences
+        enfantService.enregistrerPourEmploye(enregistre.getMatEmp(), enfants);
+        experienceService.enregistrerPourEmploye(enregistre.getMatEmp(), experiences);
+        return enregistre;
+    }
+
+    /** Enregistre (création ou mise à jour) un employé. */
+    @Transactional
     public Employe enregistrer(Employe employe) {
-        // ECH est NOT NULL en base de donnees : on evite l'exception SQL
-        // en mettant une valeur par defaut si le formulaire ne l'a pas fournie.
+        // ECH est NOT NULL en base : valeur par défaut si le formulaire ne l'a pas fournie
         if (employe.getEchelon() == null || employe.getEchelon().isBlank()) {
             employe.setEchelon("0");
         }
         return employeRepository.save(employe);
     }
 
-    /**
-     * Genere le prochain matricule disponible, au format "EMP" + 4 chiffres
-     * (ex: EMP0001, EMP0002...). Se base sur le plus grand numero existant
-     * en base, donc la suppression d'un employe ne "libere" pas son numero :
-     * le compteur ne fait qu'augmenter, il ne recule jamais.
-     */
-    public String genererProchainMatricule() {
-        int max = 0;
-        for (Employe e : employeRepository.findAll()) {
-            String matricule = e.getMatEmp();
-            if (matricule != null && matricule.toUpperCase().startsWith("EMP")) {
-                try {
-                    int numero = Integer.parseInt(matricule.substring(3).trim());
-                    if (numero > max) {
-                        max = numero;
-                    }
-                } catch (NumberFormatException ignore) {
-                    // matricule qui ne suit pas le format "EMPxxxx" -> on l'ignore
-                }
-            }
-        }
-        return String.format("EMP%04d", max + 1);
-    }
-
+    /** Passe le dossier de l'employé au statut VALIDE. */
+    @Transactional
     public Employe valider(String matEmp) {
-        Employe e = employeRepository.findById(matEmp)
-                .orElseThrow(() -> new IllegalArgumentException("Employe introuvable: " + matEmp));
-        e.setStatut(StatutEmploye.VALIDE);
-        return employeRepository.save(e);
+        Employe employe = trouverParId(matEmp);
+        employe.setStatut(StatutEmploye.VALIDE);
+        return employeRepository.save(employe);
     }
 
+    /** Supprime un employé ainsi que ses enfants et expériences. */
+    @Transactional
     public void supprimer(String matEmp) {
+        enfantService.supprimerPourEmploye(matEmp);
+        experienceService.supprimerPourEmploye(matEmp);
         employeRepository.deleteById(matEmp);
     }
 
-    // ---- Listes pour les filtres (remplace departementRepository / posteRepository) ----
-
-    public List<String> listeServices() {
-        return employeRepository.findDistinctMatSer();
-    }
-
-    public List<String> listeQualifications() {
-        return employeRepository.findDistinctCodQual();
-    }
-
-    // ---- Statistiques pour les cartes ----
-
-    public long totalEnAttente() {
-        return employeRepository.count();
-    }
-
-    public long nouveauxAujourdHui() {
-        return employeRepository.findAll().stream()
-                .filter(e -> e.getDateEmbauche() != null && e.getDateEmbauche().isEqual(LocalDate.now()))
-                .count();
-    }
-
-    public long enAttentePlusDe7Jours() {
-        return employeRepository.findAll().stream()
-                .filter(e -> e.getEnAttenteDepuisJours() > 7)
-                .count();
-    }
-
-    public long totalCeMois() {
-        LocalDate now = LocalDate.now();
-        return employeRepository.findAll().stream()
-                .filter(e -> e.getDateEmbauche() != null
-                        && e.getDateEmbauche().getMonth() == now.getMonth()
-                        && e.getDateEmbauche().getYear() == now.getYear())
-                .count();
-    }
-
-    // ---- Statistiques pour le tableau de bord (graphes) ----
+    // ------------------------------------------------------------------
+    // Matricule
+    // ------------------------------------------------------------------
 
     /**
-     * Petite structure simple (labels + valeurs) prete a etre injectee
-     * dans un graphique Chart.js cote vue.
+     * Génère le prochain matricule disponible au format "EMP" + 4 chiffres
+     * (EMP0001, EMP0002, ...). Se base sur le plus grand numéro existant :
+     * la suppression d'un employé ne "libère" pas son numéro.
      */
-    public static class SerieDonnees {
-        private final List<String> labels;
-        private final List<Long> data;
-
-        public SerieDonnees(List<String> labels, List<Long> data) {
-            this.labels = labels;
-            this.data = data;
-        }
-
-        public List<String> getLabels() { return labels; }
-        public List<Long> getData() { return data; }
-    }
-
-    public long totalEmployes() {
-        return employeRepository.count();
-    }
-
-    public long totalDepartements() {
-        // Pas d'entite "Departement" dans le projet : on compte les services (MATSER) distincts
-        return employeRepository.findDistinctMatSer().size();
-    }
-
-    /** Les 5 employes en attente les plus recents (par date d'embauche). */
-    public List<Employe> derniersEnAttente() {
-        return employeRepository.findTop5ByStatutOrderByDateEmbaucheDesc(StatutEmploye.EN_ATTENTE);
-    }
-
-    /** Repartition Hommes / Femmes (champ SEXEMP : "M" / "F"). */
-    public SerieDonnees statsSexe() {
-        long hommes = employeRepository.countBySexe("M");
-        long femmes = employeRepository.countBySexe("F");
-        return new SerieDonnees(
-                List.of("Hommes", "Femmes"),
-                List.of(hommes, femmes)
-        );
-    }
-
-    /**
-     * Repartition par qualification / poste (CODQUAL).
-     * Garde les 6 plus nombreuses, regroupe le reste dans "Autres".
-     */
-    public SerieDonnees statsQualifications() {
-        List<Object[]> lignes = employeRepository.countGroupByCodQual();
-
-        List<String> labels = new ArrayList<>();
-        List<Long> data = new ArrayList<>();
-        long autres = 0;
-
-        for (int i = 0; i < lignes.size(); i++) {
-            String qualif = (String) lignes.get(i)[0];
-            Long nombre = (Long) lignes.get(i)[1];
-            if (i < 6) {
-                labels.add(qualif);
-                data.add(nombre);
-            } else {
-                autres += nombre;
+    @Transactional(readOnly = true)
+    public String genererProchainMatricule() {
+        int max = 0;
+        for (String matricule : employeRepository.findAllMatricules()) {
+            if (matricule != null && matricule.toUpperCase().startsWith(PREFIXE_MATRICULE)) {
+                try {
+                    max = Math.max(max, Integer.parseInt(matricule.substring(PREFIXE_MATRICULE.length()).trim()));
+                } catch (NumberFormatException ignore) {
+                    // matricule hors format "EMPxxxx" : ignoré
+                }
             }
         }
-        if (autres > 0) {
-            labels.add("Autres");
-            data.add(autres);
-        }
-        return new SerieDonnees(labels, data);
-    }
-
-    /** Repartition par service (MATSER), utilisee pour le panneau "Repartition par service". */
-    public SerieDonnees statsServices() {
-        List<Object[]> lignes = employeRepository.countGroupByMatSer();
-        List<String> labels = new ArrayList<>();
-        List<Long> data = new ArrayList<>();
-        for (Object[] ligne : lignes) {
-            labels.add((String) ligne[0]);
-            data.add((Long) ligne[1]);
-        }
-        return new SerieDonnees(labels, data);
-    }
-
-    /**
-     * Repartition des employes selon leur nombre d'enfants (regroupes en
-     * buckets : 0, 1, 2, 3, 4 et plus), a partir du champ NBRENF.
-     */
-    public SerieDonnees statsNombreEnfants() {
-        List<Object[]> lignes = employeRepository.countGroupByNombreEnfants();
-
-        long[] buckets = new long[5]; // index 4 = "4 et plus"
-        for (Object[] ligne : lignes) {
-            Integer nombreEnfants = (Integer) ligne[0];
-            Long nombreEmployes = (Long) ligne[1];
-            if (nombreEnfants == null) continue;
-            int index = Math.min(nombreEnfants, 4);
-            buckets[index] += nombreEmployes;
-        }
-
-        return new SerieDonnees(
-                List.of("0 enfant", "1 enfant", "2 enfants", "3 enfants", "4+ enfants"),
-                List.of(buckets[0], buckets[1], buckets[2], buckets[3], buckets[4])
-        );
+        return String.format("%s%04d", PREFIXE_MATRICULE, max + 1);
     }
 }

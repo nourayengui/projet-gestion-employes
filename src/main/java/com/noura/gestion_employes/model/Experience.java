@@ -3,6 +3,9 @@ package com.noura.gestion_employes.model;
 import jakarta.persistence.*;
 import java.time.LocalDate;
 
+/**
+ * Expérience professionnelle antérieure d'un employé (table EXPERIENCE_UNITE).
+ */
 @Entity
 @Table(name = "EXPERIENCE_UNITE")
 public class Experience {
