@@ -1,0 +1,633 @@
+﻿matEmp,nomEnf,datNais,emploi,nivScol,rang,enducap,priseCharge,nonBoursier
+SYN0003,Aymen Ghanmi,2024-07-26,,Non scolarise,1,False,True,False
+SYN0008,Bilel Ben Ali,2008-09-07,,Lycee,1,False,True,True
+SYN0008,Yasmine Ben Ali,2017-03-20,,Primaire,2,False,True,False
+SYN0009,Habib Belhadj,2013-05-31,,College,1,False,True,False
+SYN0009,Asma Belhadj,2021-12-04,,Maternelle,2,False,True,False
+SYN0009,Nour Belhadj,2026-03-16,,Non scolarise,3,False,True,False
+SYN0011,Aymen Brahmi,2020-06-10,,Primaire,1,False,True,False
+SYN0011,Hela Brahmi,2022-11-05,,Maternelle,2,False,True,False
+SYN0011,Rami Brahmi,2023-01-19,,Maternelle,3,False,True,True
+SYN0013,Emna Zouari,2023-11-03,,Maternelle,1,False,True,True
+SYN0013,Wafa Zouari,2023-12-29,,Non scolarise,2,False,True,True
+SYN0017,Wissem Bouslama,2024-07-09,,Non scolarise,1,False,True,True
+SYN0019,Habib Bouslama,2024-08-21,,Non scolarise,1,False,True,True
+SYN0019,Marwen Bouslama,2026-01-07,,Non scolarise,2,False,True,False
+SYN0020,Aymen Msallem,2015-01-24,,Primaire,1,False,True,False
+SYN0020,Walid Msallem,2023-07-05,,Maternelle,2,False,True,False
+SYN0022,Aya Mansouri,2009-11-06,,Lycee,1,False,True,False
+SYN0022,Samia Mansouri,2022-07-31,,Maternelle,2,False,True,False
+SYN0022,Ali Mansouri,2026-11-08,,Non scolarise,3,False,True,True
+SYN0023,Fares Oueslati,2012-05-17,,College,1,False,True,False
+SYN0023,Aya Oueslati,2014-04-23,,College,2,False,True,False
+SYN0023,Houda Oueslati,2014-05-15,,College,3,False,True,False
+SYN0023,Khawla Oueslati,2019-09-30,,Primaire,4,False,True,False
+SYN0023,Anis Oueslati,2020-12-25,,Maternelle,5,False,True,False
+SYN0023,Karim Oueslati,2023-12-30,,Non scolarise,6,False,True,False
+SYN0024,Sarra Ferchichi,2002-08-19,Employe,Universitaire,1,False,True,True
+SYN0024,Cyrine Ferchichi,2004-05-14,,Universitaire,2,False,True,False
+SYN0024,Emna Ferchichi,2012-06-23,,College,3,False,True,False
+SYN0024,Meriem Ferchichi,2023-06-01,,Maternelle,4,False,True,False
+SYN0025,Walid Oueslati,2017-02-08,,Primaire,1,False,True,True
+SYN0025,Mehdi Oueslati,2018-11-30,,Primaire,2,False,True,True
+SYN0025,Amira Oueslati,2019-11-22,,Primaire,3,False,True,True
+SYN0028,Aya Hammami,2026-12-10,,Non scolarise,1,False,True,False
+SYN0028,Ghassen Hammami,2026-12-10,,Non scolarise,2,False,True,True
+SYN0030,Souad Nasri,2003-04-22,Employe,Universitaire,1,False,False,False
+SYN0031,Mariem Lahmar,2011-08-13,,Lycee,1,False,True,True
+SYN0031,Bilel Lahmar,2026-08-03,,Non scolarise,2,False,True,True
+SYN0033,Souad Mejri,2024-04-02,,Non scolarise,1,False,True,False
+SYN0037,Walid Chaouch,2017-04-30,,Primaire,1,False,True,False
+SYN0037,Houda Chaouch,2021-03-28,,Maternelle,2,False,True,False
+SYN0037,Mouna Chaouch,2021-10-19,,Maternelle,3,False,True,True
+SYN0039,Leila Hamdi,2017-06-21,,Primaire,1,False,True,False
+SYN0039,Dorra Hamdi,2026-05-28,,Non scolarise,2,False,True,True
+SYN0040,Yasmine Ayari,2015-01-14,,Primaire,1,False,True,False
+SYN0041,Rami Gharbi,2021-06-10,,Maternelle,1,False,True,False
+SYN0042,Khaled Cherif,2013-03-25,,College,1,False,True,True
+SYN0042,Yasmine Cherif,2015-10-18,,Primaire,2,False,True,False
+SYN0044,Mehdi Oueslati,2015-05-12,,Primaire,1,False,True,True
+SYN0044,Ahmed Oueslati,2018-09-19,,Primaire,2,False,True,True
+SYN0049,Walid Mabrouk,2015-06-23,,Primaire,1,False,True,True
+SYN0049,Nizar Mabrouk,2017-02-01,,Primaire,2,False,True,False
+SYN0049,Ghassen Mabrouk,2018-08-31,,Primaire,3,False,True,True
+SYN0051,Rahma Belhadj,2020-03-20,,Primaire,1,False,True,False
+SYN0051,Aya Belhadj,2022-07-02,,Maternelle,2,False,True,False
+SYN0051,Youssef Belhadj,2024-01-06,,Non scolarise,3,False,True,False
+SYN0051,Sarra Belhadj,2025-07-02,,Non scolarise,4,False,True,False
+SYN0052,Ghassen Bouazizi,2024-09-18,,Non scolarise,1,False,True,True
+SYN0053,Lotfi Brahmi,2014-09-27,,College,1,False,True,False
+SYN0053,Sarra Brahmi,2020-10-27,,Primaire,2,False,True,True
+SYN0053,Sami Brahmi,2025-01-13,,Non scolarise,3,True,True,True
+SYN0053,Mehdi Brahmi,2025-04-13,,Non scolarise,4,False,True,False
+SYN0053,Zied Brahmi,2025-11-07,,Non scolarise,5,False,True,False
+SYN0053,Anis Brahmi,2026-11-17,,Non scolarise,6,False,True,False
+SYN0056,Zied Bouslama,2012-07-26,,College,1,False,True,True
+SYN0062,Salma Karoui,2008-08-31,,Lycee,1,False,True,True
+SYN0062,Oussama Karoui,2022-12-27,,Maternelle,2,False,True,False
+SYN0062,Lotfi Karoui,2025-10-12,,Non scolarise,3,False,True,True
+SYN0064,Nizar Ben Hassen,2013-02-23,,College,1,False,True,True
+SYN0066,Habib Riahi,2010-12-07,,Lycee,1,False,True,False
+SYN0068,Fares Ben Youssef,2004-03-11,,Universitaire,1,False,False,False
+SYN0068,Habib Ben Youssef,2012-04-15,,College,2,False,True,True
+SYN0068,Mokhtar Ben Youssef,2013-08-27,,College,3,False,True,True
+SYN0068,Zied Ben Youssef,2014-03-10,,College,4,False,True,False
+SYN0069,Mohamed Bouazizi,2018-11-07,,Primaire,1,True,True,True
+SYN0074,Bilel Haddad,2025-04-23,,Non scolarise,1,False,True,False
+SYN0076,Leila Ben Youssef,2016-03-09,,Primaire,1,False,True,True
+SYN0076,Nizar Ben Youssef,2025-12-01,,Non scolarise,2,False,True,False
+SYN0079,Leila Trabelsi,2025-02-18,,Non scolarise,1,False,True,True
+SYN0084,Nadia Karoui,2021-07-09,,Maternelle,1,False,True,True
+SYN0086,Fares Bouazizi,2022-10-02,,Maternelle,1,False,True,True
+SYN0091,Imen Hammami,2018-03-24,,Primaire,1,True,True,False
+SYN0091,Mehdi Hammami,2026-07-26,,Non scolarise,2,False,True,False
+SYN0092,Rim Belhadj,2008-01-22,,Lycee,1,False,True,False
+SYN0092,Khawla Belhadj,2018-07-28,,Primaire,2,False,True,True
+SYN0093,Ali Haddad,2026-09-24,,Non scolarise,1,False,True,True
+SYN0096,Mokhtar Hammami,2015-08-31,,Primaire,1,False,True,True
+SYN0096,Mouna Hammami,2015-11-05,,Primaire,2,False,True,True
+SYN0096,Souad Hammami,2024-03-14,,Non scolarise,3,False,True,False
+SYN0098,Sarra Bouslama,2008-08-22,,Lycee,1,False,True,False
+SYN0098,Nizar Bouslama,2021-05-08,,Maternelle,2,False,True,False
+SYN0098,Amira Bouslama,2022-06-17,,Maternelle,3,False,True,True
+SYN0098,Nour Bouslama,2024-12-02,,Non scolarise,4,False,True,True
+SYN0099,Ali Gharbi,2017-02-26,,Primaire,1,False,True,True
+SYN0099,Meriem Gharbi,2018-10-30,,Primaire,2,False,True,False
+SYN0099,Slim Gharbi,2026-11-01,,Non scolarise,3,False,True,True
+SYN0101,Dorra Ben Salah,2021-02-12,,Maternelle,1,False,True,True
+SYN0105,Sami Slimani,2009-03-06,,Lycee,1,False,True,True
+SYN0106,Sarra Brahmi,2011-04-20,,Lycee,1,False,True,True
+SYN0106,Ines Brahmi,2026-02-10,,Non scolarise,2,False,True,False
+SYN0107,Karim Ferchichi,2005-02-02,,Universitaire,1,False,False,True
+SYN0107,Yasmine Ferchichi,2013-03-16,,College,2,False,True,True
+SYN0107,Hichem Ferchichi,2014-02-15,,College,3,False,True,False
+SYN0107,Samia Ferchichi,2024-07-13,,Non scolarise,4,False,True,False
+SYN0108,Amine Oueslati,2022-11-03,,Maternelle,1,False,True,False
+SYN0110,Seifeddine Riahi,2009-08-27,,Lycee,1,False,True,True
+SYN0110,Houda Riahi,2014-08-07,,College,2,False,True,False
+SYN0115,Ali Ayari,2012-10-24,,College,1,False,True,True
+SYN0115,Sami Ayari,2015-10-29,,Primaire,2,False,True,True
+SYN0115,Fares Ayari,2021-07-17,,Maternelle,3,False,True,False
+SYN0117,Imen Ferchichi,2015-10-31,,Primaire,1,False,True,True
+SYN0117,Mehdi Ferchichi,2023-07-08,,Maternelle,2,False,True,False
+SYN0118,Youssef Zayani,2006-12-15,,Universitaire,1,False,True,False
+SYN0119,Rami Riahi,2026-09-29,,Non scolarise,1,False,True,True
+SYN0120,Aya Maaloul,2018-05-27,,Primaire,1,False,True,True
+SYN0120,Nabil Maaloul,2026-06-14,,Non scolarise,2,False,True,True
+SYN0121,Ali Ben Youssef,2015-01-20,,Primaire,1,False,True,True
+SYN0122,Nabil Riahi,2005-11-15,,Universitaire,1,False,False,True
+SYN0122,Khaled Riahi,2008-02-12,,Lycee,2,False,True,True
+SYN0122,Fatma Riahi,2016-07-02,,Primaire,3,False,True,True
+SYN0122,Habib Riahi,2021-05-02,,Maternelle,4,False,True,True
+SYN0122,Amine Riahi,2026-11-12,,Non scolarise,5,False,True,True
+SYN0125,Houda Tlili,2026-09-10,,Non scolarise,1,False,True,True
+SYN0127,Rahma Bouslama,2013-07-17,,College,1,False,True,False
+SYN0129,Aymen Trabelsi,2021-02-24,,Maternelle,1,False,True,True
+SYN0129,Bilel Trabelsi,2024-01-04,,Non scolarise,2,False,True,True
+SYN0130,Samia Maaloul,2006-06-04,,Termine,1,False,True,False
+SYN0135,Cyrine Ghanmi,2011-11-25,,Lycee,1,False,True,True
+SYN0135,Hichem Ghanmi,2013-09-27,,College,2,False,True,False
+SYN0135,Khawla Ghanmi,2014-03-12,,College,3,False,True,True
+SYN0135,Sami Ghanmi,2025-09-06,,Non scolarise,4,True,True,True
+SYN0137,Mouna Khelifi,2017-02-12,,Primaire,1,False,True,True
+SYN0137,Cyrine Khelifi,2026-01-07,,Non scolarise,2,False,True,True
+SYN0141,Emna Tlili,2009-01-12,,Lycee,1,False,True,False
+SYN0141,Houda Tlili,2009-06-26,,Lycee,2,True,True,True
+SYN0141,Maher Tlili,2014-02-16,,College,3,False,True,True
+SYN0142,Ali Zayani,2023-10-02,,Maternelle,1,False,True,False
+SYN0142,Asma Zayani,2026-11-12,,Non scolarise,2,True,True,True
+SYN0146,Houda Karoui,2014-02-12,,College,1,False,True,True
+SYN0146,Bilel Karoui,2021-04-05,,Maternelle,2,False,True,True
+SYN0146,Mouna Karoui,2026-11-11,,Non scolarise,3,False,True,True
+SYN0147,Zied Haddad,2020-05-03,,Primaire,1,False,True,True
+SYN0148,Ons Cherif,2012-03-22,,College,1,False,True,True
+SYN0149,Habib Bouazizi,2016-12-28,,Primaire,1,False,True,False
+SYN0150,Lotfi Zayani,2026-01-23,,Non scolarise,1,False,True,False
+SYN0152,Marwen Ben Salah,2018-10-11,,Primaire,1,False,True,True
+SYN0152,Rahma Ben Salah,2021-01-23,,Maternelle,2,False,True,True
+SYN0153,Aymen Hammami,2022-03-27,,Maternelle,1,False,True,False
+SYN0154,Anis Haddad,2002-10-28,,Termine,1,False,False,True
+SYN0154,Mehdi Haddad,2009-09-09,,Lycee,2,False,True,False
+SYN0154,Nadia Haddad,2012-02-19,,College,3,False,True,True
+SYN0154,Sana Haddad,2013-06-13,,College,4,False,True,True
+SYN0155,Khaled Saidi,2011-10-22,,Lycee,1,False,True,True
+SYN0156,Mokhtar Ayari,2003-10-19,,Universitaire,1,False,False,False
+SYN0156,Meriem Ayari,2008-04-02,,Lycee,2,False,True,True
+SYN0158,Imen Lahmar,2022-09-04,,Maternelle,1,False,True,True
+SYN0159,Seifeddine Khelifi,2026-06-24,,Non scolarise,1,False,True,False
+SYN0163,Anis Hamdi,2023-07-16,,Maternelle,1,False,True,True
+SYN0163,Rania Hamdi,2023-09-14,,Maternelle,2,False,True,False
+SYN0164,Nabil Haddad,2017-04-24,,Primaire,1,False,True,False
+SYN0165,Nizar Tlili,2026-01-20,,Non scolarise,1,False,True,False
+SYN0166,Sami Oueslati,2017-03-17,,Primaire,1,False,True,True
+SYN0169,Aya Ben Hassen,2017-02-06,,Primaire,1,False,True,True
+SYN0169,Zied Ben Hassen,2019-05-16,,Primaire,2,False,True,False
+SYN0169,Ons Ben Hassen,2020-12-20,,Maternelle,3,False,True,True
+SYN0169,Aymen Ben Hassen,2023-12-13,,Non scolarise,4,False,True,False
+SYN0170,Rania Gharbi,2010-07-21,,Lycee,1,False,True,True
+SYN0171,Nabil Ferchichi,2009-04-21,,Lycee,1,False,True,True
+SYN0171,Imen Ferchichi,2009-07-17,,Lycee,2,False,True,True
+SYN0171,Ons Ferchichi,2013-03-31,,College,3,False,True,False
+SYN0171,Fares Ferchichi,2023-12-26,,Non scolarise,4,False,True,False
+SYN0171,Asma Ferchichi,2026-09-20,,Non scolarise,5,False,True,True
+SYN0172,Anis Ben Hassen,2025-09-28,,Non scolarise,1,False,True,False
+SYN0175,Ghassen Brahmi,2018-08-27,,Primaire,1,False,True,True
+SYN0178,Slim Zayani,2017-02-19,,Primaire,1,True,True,False
+SYN0178,Youssef Zayani,2017-08-25,,Primaire,2,False,True,False
+SYN0178,Mohamed Zayani,2021-08-26,,Maternelle,3,False,True,False
+SYN0180,Marwen Bouazizi,2007-12-07,,Universitaire,1,False,True,False
+SYN0180,Amira Bouazizi,2013-04-05,,College,2,False,True,False
+SYN0186,Asma Nasri,2013-05-10,,College,1,False,True,True
+SYN0186,Mokhtar Nasri,2014-04-27,,College,2,False,True,True
+SYN0186,Youssef Nasri,2026-11-30,,Non scolarise,3,False,True,True
+SYN0190,Meriem Hammami,2011-11-02,,Lycee,1,False,True,False
+SYN0190,Mohamed Hammami,2015-04-04,,Primaire,2,False,True,False
+SYN0190,Mariem Hammami,2023-03-30,,Maternelle,3,False,True,False
+SYN0190,Wissem Hammami,2023-08-17,,Maternelle,4,False,True,False
+SYN0193,Aymen Chaouch,2010-03-01,,Lycee,1,False,True,False
+SYN0193,Nadia Chaouch,2011-02-17,,Lycee,2,False,True,True
+SYN0194,Fatma Bouslama,2015-07-24,,Primaire,1,False,True,False
+SYN0194,Wafa Bouslama,2024-04-01,,Non scolarise,2,False,True,True
+SYN0197,Mariem Karoui,2021-03-01,,Maternelle,1,False,True,True
+SYN0199,Asma Belhadj,2023-11-21,,Maternelle,1,False,True,False
+SYN0206,Ines Zayani,2013-01-22,,College,1,False,True,False
+SYN0206,Zied Zayani,2018-06-22,,Primaire,2,False,True,True
+SYN0206,Marwen Zayani,2022-06-06,,Maternelle,3,False,True,True
+SYN0208,Lotfi Ferchichi,2016-04-27,,Primaire,1,False,True,False
+SYN0210,Wafa Ben Youssef,2007-07-22,,Termine,1,False,True,False
+SYN0210,Sarra Ben Youssef,2008-10-28,,Lycee,2,False,True,False
+SYN0210,Mariem Ben Youssef,2011-01-22,,Lycee,3,False,True,True
+SYN0210,Oussama Ben Youssef,2020-11-01,,Primaire,4,False,True,False
+SYN0211,Seifeddine Ben Mansour,2024-05-03,,Non scolarise,1,False,True,True
+SYN0214,Rahma Mabrouk,2010-10-03,,Lycee,1,False,True,True
+SYN0214,Houda Mabrouk,2012-09-18,,College,2,False,True,False
+SYN0214,Yasmine Mabrouk,2017-08-30,,Primaire,3,False,True,True
+SYN0214,Mariem Mabrouk,2021-06-07,,Maternelle,4,False,True,True
+SYN0220,Mohamed Zayani,2025-04-10,,Non scolarise,1,False,True,True
+SYN0221,Nizar Hammami,2006-08-14,,Universitaire,1,False,True,False
+SYN0221,Imen Hammami,2006-12-03,,Universitaire,2,False,True,True
+SYN0221,Youssef Hammami,2011-02-25,,Lycee,3,False,True,True
+SYN0221,Zied Hammami,2022-09-03,,Maternelle,4,False,True,True
+SYN0222,Asma Mejri,2026-06-16,,Non scolarise,1,False,True,True
+SYN0227,Habib Gharbi,2016-11-07,,Primaire,1,True,True,True
+SYN0227,Dorra Gharbi,2019-06-08,,Primaire,2,False,True,False
+SYN0227,Bilel Gharbi,2019-12-17,,Primaire,3,False,True,True
+SYN0229,Ons Bouslama,2026-07-17,,Non scolarise,1,False,True,False
+SYN0229,Aymen Bouslama,2026-12-01,,Non scolarise,2,False,True,False
+SYN0234,Souad Jebali,2013-05-21,,College,1,False,True,False
+SYN0234,Rim Jebali,2021-01-03,,Maternelle,2,False,True,True
+SYN0234,Salma Jebali,2026-01-09,,Non scolarise,3,False,True,True
+SYN0234,Khawla Jebali,2026-02-14,,Non scolarise,4,False,True,False
+SYN0235,Aya Zouari,2026-02-24,,Non scolarise,1,False,True,True
+SYN0236,Mariem Chaouch,2012-08-28,,College,1,False,True,True
+SYN0242,Youssef Slimani,2017-11-16,,Primaire,1,False,True,False
+SYN0247,Dorra Lahmar,2014-03-04,,College,1,False,True,False
+SYN0247,Khawla Lahmar,2022-01-22,,Maternelle,2,False,True,True
+SYN0248,Khaled Riahi,2023-11-09,,Maternelle,1,False,True,False
+SYN0248,Mohamed Riahi,2024-05-12,,Non scolarise,2,False,True,False
+SYN0248,Rami Riahi,2026-03-09,,Non scolarise,3,False,True,False
+SYN0250,Sana Ben Amor,2021-04-23,,Maternelle,1,False,True,True
+SYN0250,Samia Ben Amor,2025-08-31,,Non scolarise,2,False,True,False
+SYN0252,Imen Hammami,2011-04-28,,Lycee,1,False,True,True
+SYN0252,Ahmed Hammami,2012-03-09,,College,2,False,True,False
+SYN0252,Oussama Hammami,2012-04-28,,College,3,False,True,True
+SYN0252,Hamza Hammami,2020-03-09,,Primaire,4,False,True,False
+SYN0254,Nabil Belhadj,2009-07-07,,Lycee,1,False,True,False
+SYN0254,Cyrine Belhadj,2015-08-23,,Primaire,2,False,True,True
+SYN0257,Ons Trabelsi,2025-03-10,,Non scolarise,1,False,True,True
+SYN0260,Nadia Riahi,2006-09-19,,Universitaire,1,False,True,False
+SYN0260,Anis Riahi,2020-08-19,,Primaire,2,False,True,False
+SYN0260,Houda Riahi,2026-11-12,,Non scolarise,3,False,True,False
+SYN0261,Imen Karoui,2024-01-18,,Non scolarise,1,False,True,False
+SYN0261,Youssef Karoui,2024-07-12,,Non scolarise,2,False,True,False
+SYN0261,Fares Karoui,2025-05-25,,Non scolarise,3,False,True,False
+SYN0263,Marwen Kefi,2020-02-09,,Primaire,1,False,True,True
+SYN0263,Bilel Kefi,2024-06-21,,Non scolarise,2,False,True,True
+SYN0266,Youssef Ayari,2014-01-25,,College,1,False,True,False
+SYN0266,Nabil Ayari,2014-06-17,,College,2,False,True,False
+SYN0266,Ghassen Ayari,2019-09-12,,Primaire,3,False,True,True
+SYN0266,Salma Ayari,2021-07-23,,Maternelle,4,False,True,True
+SYN0269,Seifeddine Ghanmi,2022-06-29,,Maternelle,1,False,True,False
+SYN0270,Wissem Zayani,2009-01-28,,Lycee,1,False,True,False
+SYN0270,Cyrine Zayani,2011-12-23,,College,2,False,True,True
+SYN0270,Marwen Zayani,2015-01-02,,Primaire,3,False,True,True
+SYN0270,Salma Zayani,2021-12-01,,Maternelle,4,False,True,True
+SYN0272,Anis Cherif,2018-06-11,,Primaire,1,False,True,True
+SYN0272,Nizar Cherif,2018-09-09,,Primaire,2,False,True,True
+SYN0272,Slim Cherif,2025-07-09,,Non scolarise,3,False,True,True
+SYN0273,Zied Ben Mansour,2024-02-11,,Non scolarise,1,False,True,False
+SYN0274,Fares Oueslati,2023-09-02,,Maternelle,1,False,True,True
+SYN0275,Imen Khelifi,2009-01-15,,Lycee,1,False,True,True
+SYN0275,Wissem Khelifi,2010-01-18,,Lycee,2,False,True,False
+SYN0275,Walid Khelifi,2019-03-09,,Primaire,3,False,True,False
+SYN0276,Sana Nasri,2007-06-04,,Universitaire,1,False,True,True
+SYN0276,Mokhtar Nasri,2012-11-23,,College,2,False,True,True
+SYN0276,Imen Nasri,2018-02-03,,Primaire,3,False,True,True
+SYN0276,Ons Nasri,2019-03-13,,Primaire,4,False,True,True
+SYN0278,Aya Slimani,2004-12-31,,Termine,1,True,False,True
+SYN0278,Bilel Slimani,2010-05-23,,Lycee,2,False,True,True
+SYN0278,Olfa Slimani,2018-11-30,,Primaire,3,False,True,True
+SYN0279,Nizar Hammami,2008-06-08,,Lycee,1,False,True,True
+SYN0279,Ons Hammami,2011-02-15,,Lycee,2,False,True,True
+SYN0279,Seifeddine Hammami,2015-09-29,,Primaire,3,False,True,False
+SYN0279,Aymen Hammami,2016-04-21,,Primaire,4,False,True,False
+SYN0279,Hichem Hammami,2022-06-19,,Maternelle,5,False,True,False
+SYN0279,Samia Hammami,2022-08-13,,Maternelle,6,False,True,True
+SYN0281,Mariem Karoui,2015-10-28,,Primaire,1,False,True,True
+SYN0281,Salma Karoui,2026-02-04,,Non scolarise,2,False,True,True
+SYN0282,Fares Ghanmi,2023-02-07,,Maternelle,1,False,True,False
+SYN0282,Yasmine Ghanmi,2024-02-08,,Non scolarise,2,False,True,False
+SYN0283,Youssef Oueslati,2009-02-10,,Lycee,1,False,True,False
+SYN0283,Houda Oueslati,2018-07-03,,Primaire,2,False,True,False
+SYN0283,Slim Oueslati,2022-08-04,,Maternelle,3,False,True,False
+SYN0288,Rania Sassi,2010-03-19,,Lycee,1,False,True,False
+SYN0293,Seifeddine Lahmar,2019-11-09,,Primaire,1,False,True,True
+SYN0293,Ines Lahmar,2021-01-25,,Maternelle,2,False,True,False
+SYN0295,Amira Nasri,2002-07-16,,Universitaire,1,False,False,True
+SYN0295,Aya Nasri,2013-04-28,,College,2,True,True,False
+SYN0295,Seifeddine Nasri,2022-07-13,,Maternelle,3,False,True,False
+SYN0297,Hamza Ben Hassen,2021-03-30,,Maternelle,1,False,True,False
+SYN0302,Anis Bouslama,2007-07-17,,Universitaire,1,False,True,False
+SYN0302,Lotfi Bouslama,2021-01-12,,Maternelle,2,False,True,True
+SYN0302,Mariem Bouslama,2021-07-15,,Maternelle,3,False,True,True
+SYN0303,Nadia Bouslama,2007-07-16,,Universitaire,1,False,True,True
+SYN0303,Salma Bouslama,2010-02-04,,Lycee,2,False,True,True
+SYN0303,Samia Bouslama,2012-11-30,,College,3,False,True,True
+SYN0305,Maher Hammami,2008-07-27,,Lycee,1,False,True,False
+SYN0305,Houda Hammami,2022-03-12,,Maternelle,2,False,True,False
+SYN0305,Sana Hammami,2025-10-13,,Non scolarise,3,False,True,True
+SYN0305,Rania Hammami,2025-11-16,,Non scolarise,4,True,True,True
+SYN0306,Karim Ben Mansour,2020-07-31,,Primaire,1,False,True,False
+SYN0307,Hichem Chaouch,2018-04-20,,Primaire,1,False,True,True
+SYN0307,Ons Chaouch,2024-12-22,,Non scolarise,2,False,True,False
+SYN0310,Ali Brahmi,2020-09-18,,Primaire,1,False,True,False
+SYN0310,Nour Brahmi,2025-01-20,,Non scolarise,2,False,True,False
+SYN0310,Marwen Brahmi,2026-06-03,,Non scolarise,3,False,True,True
+SYN0312,Zied Trabelsi,2005-11-22,,Termine,1,False,False,False
+SYN0312,Mohamed Trabelsi,2007-11-01,,Termine,2,False,True,False
+SYN0312,Nabil Trabelsi,2021-11-11,,Maternelle,3,False,True,False
+SYN0312,Wissem Trabelsi,2023-05-10,,Maternelle,4,False,True,True
+SYN0314,Aya Brahmi,2018-01-23,,Primaire,1,False,True,True
+SYN0316,Imen Gharbi,2026-08-25,,Non scolarise,1,False,True,False
+SYN0318,Zied Kefi,2026-12-02,,Non scolarise,1,False,True,False
+SYN0320,Nadia Ghanmi,2013-11-11,,College,1,False,True,False
+SYN0320,Marwen Ghanmi,2023-05-28,,Maternelle,2,False,True,False
+SYN0322,Mehdi Ghanmi,2014-06-17,,College,1,False,True,True
+SYN0322,Salma Ghanmi,2018-06-01,,Primaire,2,False,True,False
+SYN0324,Rim Ferchichi,2014-11-30,,College,1,False,True,True
+SYN0324,Marwen Ferchichi,2024-10-12,,Non scolarise,2,False,True,False
+SYN0326,Ahmed Ghanmi,2014-02-16,,College,1,False,True,False
+SYN0326,Hela Ghanmi,2017-08-13,,Primaire,2,False,True,True
+SYN0326,Zied Ghanmi,2018-09-15,,Primaire,3,False,True,False
+SYN0326,Ali Ghanmi,2022-06-29,,Maternelle,4,False,True,True
+SYN0329,Leila Oueslati,2020-11-14,,Primaire,1,False,True,False
+SYN0332,Souad Ben Salah,2008-05-08,,Lycee,1,False,True,True
+SYN0332,Amine Ben Salah,2012-09-10,,College,2,False,True,True
+SYN0335,Salma Ghanmi,2007-01-23,,Universitaire,1,False,True,True
+SYN0335,Ali Ghanmi,2008-07-28,,Lycee,2,False,True,True
+SYN0335,Rahma Ghanmi,2015-08-01,,Primaire,3,False,True,True
+SYN0335,Ahmed Ghanmi,2023-06-01,,Maternelle,4,False,True,True
+SYN0337,Fatma Hammami,2025-09-29,,Non scolarise,1,False,True,False
+SYN0337,Samia Hammami,2026-05-01,,Non scolarise,2,False,True,False
+SYN0341,Bilel Haddad,2016-06-25,,Primaire,1,False,True,False
+SYN0348,Hichem Lahmar,2015-02-04,,Primaire,1,False,True,False
+SYN0348,Imen Lahmar,2025-06-28,,Non scolarise,2,False,True,True
+SYN0349,Sami Jebali,2006-05-28,,Termine,1,False,True,False
+SYN0349,Fares Jebali,2013-05-01,,College,2,False,True,False
+SYN0349,Fatma Jebali,2016-11-07,,Primaire,3,False,True,False
+SYN0352,Youssef Ben Hassen,2004-12-14,,Termine,1,False,False,True
+SYN0352,Ines Ben Hassen,2006-07-11,,Universitaire,2,False,True,False
+SYN0352,Rania Ben Hassen,2009-02-28,,Lycee,3,False,True,False
+SYN0352,Houda Ben Hassen,2026-09-20,,Non scolarise,4,False,True,True
+SYN0357,Meriem Jebali,2021-01-24,,Maternelle,1,False,True,True
+SYN0360,Ali Zayani,2018-09-19,,Primaire,1,False,True,False
+SYN0361,Bilel Mejri,2008-08-22,,Lycee,1,False,True,False
+SYN0361,Nizar Mejri,2022-01-19,,Maternelle,2,False,True,False
+SYN0361,Hichem Mejri,2023-09-18,,Maternelle,3,False,True,True
+SYN0362,Asma Dridi,2026-08-17,,Non scolarise,1,False,True,True
+SYN0362,Hichem Dridi,2026-11-17,,Non scolarise,2,False,True,False
+SYN0366,Mehdi Ayari,2015-01-17,,Primaire,1,False,True,False
+SYN0369,Samia Slimani,2010-11-13,,Lycee,1,False,True,False
+SYN0369,Karim Slimani,2016-03-19,,Primaire,2,False,True,False
+SYN0369,Souad Slimani,2016-06-20,,Primaire,3,False,True,False
+SYN0369,Ahmed Slimani,2026-07-19,,Non scolarise,4,False,True,True
+SYN0371,Asma Belhadj,2020-03-26,,Primaire,1,False,True,False
+SYN0371,Zied Belhadj,2026-08-04,,Non scolarise,2,False,True,True
+SYN0372,Imen Brahmi,2008-10-30,,Lycee,1,False,True,False
+SYN0372,Houda Brahmi,2013-10-15,,College,2,False,True,True
+SYN0372,Nabil Brahmi,2014-01-01,,College,3,False,True,True
+SYN0372,Ghassen Brahmi,2022-01-12,,Maternelle,4,False,True,False
+SYN0372,Olfa Brahmi,2025-03-21,,Non scolarise,5,False,True,True
+SYN0372,Rahma Brahmi,2025-08-13,,Non scolarise,6,False,True,False
+SYN0374,Walid Cherif,2022-12-22,,Maternelle,1,False,True,True
+SYN0375,Hamza Saidi,2012-08-28,,College,1,False,True,True
+SYN0375,Asma Saidi,2019-04-24,,Primaire,2,False,True,False
+SYN0375,Imen Saidi,2019-08-05,,Primaire,3,False,True,False
+SYN0376,Imen Mansouri,2015-08-19,,Primaire,1,True,True,False
+SYN0376,Yasmine Mansouri,2016-12-02,,Primaire,2,False,True,True
+SYN0377,Ahmed Mabrouk,2019-09-29,,Primaire,1,False,True,False
+SYN0377,Nizar Mabrouk,2025-08-24,,Non scolarise,2,False,True,True
+SYN0378,Fatma Ferchichi,2015-12-02,,Primaire,1,False,True,True
+SYN0378,Khawla Ferchichi,2019-06-14,,Primaire,2,False,True,False
+SYN0378,Ons Ferchichi,2019-12-01,,Primaire,3,False,True,False
+SYN0382,Rami Dridi,2013-08-06,,College,1,False,True,True
+SYN0382,Marwen Dridi,2016-12-16,,Primaire,2,False,True,False
+SYN0382,Lotfi Dridi,2020-11-05,,Primaire,3,False,True,False
+SYN0383,Ons Belhadj,2008-06-26,,Lycee,1,False,True,False
+SYN0383,Asma Belhadj,2017-09-25,,Primaire,2,False,True,False
+SYN0384,Marwen Mabrouk,2014-10-28,,College,1,False,True,False
+SYN0384,Nadia Mabrouk,2017-06-22,,Primaire,2,False,True,True
+SYN0384,Mohamed Mabrouk,2023-12-22,,Non scolarise,3,False,True,True
+SYN0385,Ons Khelifi,2013-10-25,,College,1,False,True,False
+SYN0386,Amira Maaloul,2016-10-17,,Primaire,1,False,True,True
+SYN0386,Slim Maaloul,2026-02-09,,Non scolarise,2,False,True,True
+SYN0387,Asma Hammami,2004-04-02,,Universitaire,1,False,False,True
+SYN0387,Anis Hammami,2004-11-21,,Universitaire,2,False,False,False
+SYN0387,Rahma Hammami,2013-06-08,,College,3,False,True,False
+SYN0387,Hela Hammami,2021-10-22,,Maternelle,4,False,True,True
+SYN0387,Ali Hammami,2025-04-27,,Non scolarise,5,False,True,False
+SYN0388,Khaled Msallem,2013-10-05,,College,1,False,True,False
+SYN0388,Nizar Msallem,2023-11-26,,Maternelle,2,False,True,True
+SYN0389,Maher Chaouch,2012-10-09,,College,1,True,True,False
+SYN0389,Zied Chaouch,2014-08-22,,College,2,False,True,True
+SYN0394,Leila Hammami,2025-01-17,,Non scolarise,1,False,True,False
+SYN0394,Ali Hammami,2026-08-30,,Non scolarise,2,False,True,False
+SYN0395,Rania Ghanmi,2005-06-10,,Universitaire,1,False,False,True
+SYN0395,Sana Ghanmi,2015-12-05,,Primaire,2,False,True,False
+SYN0395,Rahma Ghanmi,2017-11-15,,Primaire,3,False,True,True
+SYN0397,Maher Mejri,2005-12-18,,Universitaire,1,False,True,True
+SYN0397,Marwen Mejri,2017-07-18,,Primaire,2,False,True,True
+SYN0397,Youssef Mejri,2018-06-09,,Primaire,3,False,True,True
+SYN0397,Ghassen Mejri,2018-10-11,,Primaire,4,False,True,False
+SYN0397,Aya Mejri,2026-09-12,,Non scolarise,5,False,True,True
+SYN0398,Fatma Ben Amor,2023-02-10,,Maternelle,1,False,True,False
+SYN0400,Khawla Msallem,2016-07-19,,Primaire,1,False,True,False
+SYN0400,Ines Msallem,2025-12-01,,Non scolarise,2,True,True,True
+SYN0401,Salma Haddad,2009-11-18,,Lycee,1,False,True,False
+SYN0401,Dorra Haddad,2021-08-11,,Maternelle,2,False,True,True
+SYN0405,Olfa Mansouri,2019-06-21,,Primaire,1,False,True,False
+SYN0405,Anis Mansouri,2019-10-05,,Primaire,2,False,True,False
+SYN0405,Mohamed Mansouri,2023-10-03,,Maternelle,3,False,True,True
+SYN0407,Mokhtar Zayani,2002-08-06,,Termine,1,False,False,True
+SYN0407,Walid Zayani,2025-01-15,,Non scolarise,2,False,True,False
+SYN0409,Ahmed Hamdi,2013-05-11,,College,1,False,True,False
+SYN0409,Sarra Hamdi,2022-01-20,,Maternelle,2,False,True,False
+SYN0410,Sarra Hammami,2021-05-23,,Maternelle,1,False,True,False
+SYN0412,Fares Mabrouk,2020-01-25,,Primaire,1,False,True,True
+SYN0412,Mehdi Mabrouk,2022-07-06,,Maternelle,2,False,True,True
+SYN0414,Mokhtar Mabrouk,2012-01-14,,College,1,False,True,False
+SYN0414,Khawla Mabrouk,2015-01-24,,Primaire,2,False,True,False
+SYN0415,Aymen Khelifi,2015-08-13,,Primaire,1,False,True,False
+SYN0415,Anis Khelifi,2016-01-12,,Primaire,2,False,True,False
+SYN0415,Mokhtar Khelifi,2017-07-02,,Primaire,3,False,True,False
+SYN0415,Slim Khelifi,2018-02-22,,Primaire,4,False,True,False
+SYN0415,Ons Khelifi,2025-08-20,,Non scolarise,5,False,True,False
+SYN0416,Olfa Ben Hassen,2017-12-08,,Primaire,1,False,True,False
+SYN0416,Mariem Ben Hassen,2022-09-18,,Maternelle,2,False,True,True
+SYN0416,Sarra Ben Hassen,2023-04-10,,Maternelle,3,False,True,False
+SYN0419,Bilel Mabrouk,2004-07-28,,Universitaire,1,False,True,True
+SYN0419,Cyrine Mabrouk,2022-11-19,,Maternelle,2,False,True,False
+SYN0419,Mokhtar Mabrouk,2025-09-02,,Non scolarise,3,False,True,False
+SYN0420,Mokhtar Hamdi,2012-02-07,,College,1,False,True,True
+SYN0424,Yasmine Sassi,2012-02-29,,College,1,False,True,True
+SYN0425,Lotfi Haddad,2026-07-30,,Non scolarise,1,False,True,False
+SYN0426,Asma Ayari,2018-01-12,,Primaire,1,False,True,False
+SYN0426,Rahma Ayari,2019-09-06,,Primaire,2,False,True,True
+SYN0429,Rami Mejri,2017-06-12,,Primaire,1,False,True,True
+SYN0429,Rim Mejri,2019-05-13,,Primaire,2,False,True,True
+SYN0430,Mohamed Haddad,2020-12-05,,Primaire,1,False,True,False
+SYN0431,Emna Cherif,2011-06-19,,Lycee,1,False,True,True
+SYN0432,Anis Jebali,2004-02-05,Employe,Universitaire,1,False,False,True
+SYN0432,Ghassen Jebali,2008-02-03,,Lycee,2,False,True,True
+SYN0432,Ons Jebali,2015-06-03,,Primaire,3,False,True,False
+SYN0432,Youssef Jebali,2021-07-26,,Maternelle,4,False,True,False
+SYN0432,Leila Jebali,2023-01-27,,Maternelle,5,False,True,False
+SYN0434,Ghassen Msallem,2024-09-19,,Non scolarise,1,False,True,True
+SYN0436,Leila Ben Ali,2014-04-06,,College,1,False,True,False
+SYN0436,Samia Ben Ali,2020-12-13,,Maternelle,2,False,True,False
+SYN0436,Sarra Ben Ali,2022-08-07,,Maternelle,3,False,True,True
+SYN0437,Walid Ben Amor,2012-04-12,,College,1,False,True,False
+SYN0437,Sami Ben Amor,2017-01-13,,Primaire,2,False,True,False
+SYN0437,Hichem Ben Amor,2026-05-28,,Non scolarise,3,False,True,False
+SYN0437,Aya Ben Amor,2026-06-28,,Non scolarise,4,False,True,False
+SYN0438,Cyrine Ben Salah,2015-11-11,,Primaire,1,False,True,True
+SYN0438,Salma Ben Salah,2024-08-09,,Non scolarise,2,False,True,True
+SYN0439,Rim Hammami,2026-02-11,,Non scolarise,1,False,True,True
+SYN0441,Ghassen Oueslati,2017-04-24,,Primaire,1,False,True,True
+SYN0441,Rania Oueslati,2021-09-17,,Maternelle,2,False,True,False
+SYN0442,Olfa Karoui,2024-06-10,,Non scolarise,1,False,True,True
+SYN0443,Khaled Nasri,2015-07-18,,Primaire,1,False,True,True
+SYN0443,Dorra Nasri,2017-09-06,,Primaire,2,False,True,False
+SYN0443,Youssef Nasri,2025-01-11,,Non scolarise,3,False,True,True
+SYN0448,Nour Bouslama,2020-10-09,,Primaire,1,False,True,True
+SYN0449,Ghassen Msallem,2021-06-20,,Maternelle,1,False,True,True
+SYN0450,Ghassen Chaouch,2007-03-13,,Universitaire,1,False,True,False
+SYN0450,Oussama Chaouch,2008-07-30,,Lycee,2,False,True,True
+SYN0450,Rami Chaouch,2015-03-14,,Primaire,3,True,True,False
+SYN0450,Mokhtar Chaouch,2025-01-01,,Non scolarise,4,False,True,False
+SYN0450,Ines Chaouch,2026-03-19,,Non scolarise,5,False,True,False
+SYN0454,Maher Riahi,2011-10-06,,Lycee,1,False,True,False
+SYN0454,Hichem Riahi,2013-11-17,,College,2,False,True,True
+SYN0456,Oussama Lahmar,2014-10-31,,College,1,False,True,True
+SYN0456,Walid Lahmar,2014-12-07,,College,2,False,True,True
+SYN0457,Sami Chaouch,2026-12-10,,Non scolarise,1,False,True,False
+SYN0458,Nour Brahmi,2024-02-05,,Non scolarise,1,False,True,True
+SYN0460,Sana Khelifi,2008-11-18,,Lycee,1,False,True,False
+SYN0460,Yasmine Khelifi,2023-10-06,,Maternelle,2,False,True,True
+SYN0460,Rim Khelifi,2024-04-03,,Non scolarise,3,False,True,True
+SYN0461,Samia Tlili,2014-11-11,,College,1,False,True,False
+SYN0461,Rim Tlili,2026-11-10,,Non scolarise,2,False,True,False
+SYN0464,Rim Sassi,2021-04-06,,Maternelle,1,False,True,False
+SYN0465,Walid Ben Mansour,2015-05-07,,Primaire,1,False,True,True
+SYN0465,Mohamed Ben Mansour,2018-07-18,,Primaire,2,False,True,True
+SYN0465,Amine Ben Mansour,2020-08-18,,Primaire,3,False,True,False
+SYN0466,Rahma Karoui,2012-04-10,,College,1,False,True,False
+SYN0466,Ali Karoui,2016-12-06,,Primaire,2,True,True,True
+SYN0471,Souad Slimani,2018-12-08,,Primaire,1,False,True,False
+SYN0471,Rahma Slimani,2022-08-11,,Maternelle,2,False,True,True
+SYN0471,Maher Slimani,2025-08-16,,Non scolarise,3,False,True,True
+SYN0471,Khaled Slimani,2025-10-14,,Non scolarise,4,False,True,False
+SYN0473,Nabil Belhadj,2020-04-06,,Primaire,1,False,True,True
+SYN0474,Slim Zayani,2014-03-18,,College,1,False,True,False
+SYN0474,Ahmed Zayani,2014-05-10,,College,2,False,True,True
+SYN0474,Lotfi Zayani,2021-09-11,,Maternelle,3,False,True,True
+SYN0475,Mehdi Tlili,2024-10-08,,Non scolarise,1,False,True,False
+SYN0478,Nabil Oueslati,2009-04-06,,Lycee,1,False,True,False
+SYN0484,Walid Haddad,2016-01-02,,Primaire,1,False,True,False
+SYN0485,Mehdi Trabelsi,2025-06-03,,Non scolarise,1,False,True,True
+SYN0487,Bilel Zayani,2002-10-17,Employe,Termine,1,False,False,False
+SYN0487,Anis Zayani,2003-03-02,Employe,Termine,2,False,False,False
+SYN0488,Nadia Oueslati,2006-06-19,,Universitaire,1,False,True,True
+SYN0488,Rahma Oueslati,2009-02-19,,Lycee,2,False,True,False
+SYN0488,Oussama Oueslati,2013-04-01,,College,3,False,True,True
+SYN0488,Nabil Oueslati,2015-02-12,,Primaire,4,False,True,True
+SYN0488,Imen Oueslati,2020-01-28,,Primaire,5,False,True,True
+SYN0488,Aymen Oueslati,2022-12-19,,Maternelle,6,False,True,True
+SYN0490,Slim Kefi,2008-04-15,,Lycee,1,False,True,False
+SYN0490,Nizar Kefi,2023-08-31,,Maternelle,2,True,True,False
+SYN0493,Samia Ben Hassen,2004-06-25,,Universitaire,1,False,False,False
+SYN0493,Sami Ben Hassen,2012-02-24,,College,2,False,True,False
+SYN0493,Ahmed Ben Hassen,2017-03-10,,Primaire,3,False,True,False
+SYN0499,Rami Trabelsi,2003-11-23,Employe,Universitaire,1,False,False,False
+SYN0499,Rahma Trabelsi,2005-05-08,,Termine,2,True,False,False
+SYN0499,Slim Trabelsi,2006-03-17,,Universitaire,3,False,True,False
+SYN0499,Aya Trabelsi,2008-04-26,,Lycee,4,False,True,True
+SYN0499,Ali Trabelsi,2008-06-16,,Lycee,5,False,True,True
+SYN0499,Marwen Trabelsi,2013-10-01,,College,6,False,True,False
+SYN0500,Habib Slimani,2011-03-26,,Lycee,1,False,True,True
+SYN0500,Seifeddine Slimani,2019-12-03,,Primaire,2,False,True,False
+SYN0500,Zied Slimani,2025-02-27,,Non scolarise,3,False,True,True
+SYN0504,Marwen Bouazizi,2022-03-04,,Maternelle,1,False,True,True
+SYN0504,Mehdi Bouazizi,2023-07-25,,Maternelle,2,False,True,True
+SYN0505,Samia Ben Salah,2021-10-28,,Maternelle,1,False,True,True
+SYN0509,Samia Saidi,2018-08-09,,Primaire,1,False,True,True
+SYN0511,Hichem Karoui,2005-11-30,,Universitaire,1,False,True,False
+SYN0511,Ines Karoui,2006-11-15,,Universitaire,2,False,True,False
+SYN0511,Cyrine Karoui,2021-01-02,,Maternelle,3,False,True,False
+SYN0514,Mohamed Ben Ali,2024-10-22,,Non scolarise,1,True,True,False
+SYN0515,Leila Haddad,2022-02-19,,Maternelle,1,False,True,True
+SYN0517,Ali Bouazizi,2026-12-10,,Non scolarise,1,False,True,False
+SYN0518,Mariem Msallem,2006-11-15,,Universitaire,1,False,True,False
+SYN0520,Cyrine Tlili,2008-04-26,,Lycee,1,False,True,True
+SYN0520,Ghassen Tlili,2016-05-11,,Primaire,2,False,True,False
+SYN0520,Marwen Tlili,2024-11-17,,Non scolarise,3,False,True,False
+SYN0522,Rahma Mejri,2020-06-20,,Primaire,1,False,True,False
+SYN0522,Hichem Mejri,2022-05-19,,Maternelle,2,False,True,False
+SYN0523,Dorra Chaouch,2014-01-07,,College,1,False,True,True
+SYN0523,Emna Chaouch,2022-10-07,,Maternelle,2,False,True,True
+SYN0523,Habib Chaouch,2023-04-22,,Maternelle,3,False,True,False
+SYN0523,Mokhtar Chaouch,2026-10-22,,Non scolarise,4,False,True,False
+SYN0524,Ahmed Hamdi,2022-01-14,,Maternelle,1,False,True,False
+SYN0525,Nadia Bouazizi,2022-08-11,,Maternelle,1,False,True,True
+SYN0526,Walid Gharbi,2013-03-27,,College,1,False,True,False
+SYN0526,Mariem Gharbi,2019-12-25,,Primaire,2,False,True,True
+SYN0530,Oussama Hammami,2026-06-14,,Non scolarise,1,False,True,True
+SYN0533,Hichem Kefi,2021-09-19,,Maternelle,1,False,True,False
+SYN0533,Hela Kefi,2022-09-02,,Maternelle,2,True,True,True
+SYN0534,Houda Msallem,2016-12-07,,Primaire,1,False,True,False
+SYN0535,Mariem Tlili,2025-01-13,,Non scolarise,1,False,True,True
+SYN0539,Fares Brahmi,2011-08-29,,Lycee,1,True,True,False
+SYN0539,Mouna Brahmi,2014-05-18,,College,2,False,True,True
+SYN0539,Mehdi Brahmi,2017-01-08,,Primaire,3,False,True,True
+SYN0539,Khaled Brahmi,2018-10-22,,Primaire,4,False,True,True
+SYN0539,Emna Brahmi,2021-08-04,,Maternelle,5,False,True,True
+SYN0540,Meriem Belhadj,2011-04-08,,Lycee,1,False,True,False
+SYN0540,Ines Belhadj,2011-11-10,,Lycee,2,False,True,False
+SYN0540,Imen Belhadj,2013-01-05,,College,3,False,True,False
+SYN0540,Leila Belhadj,2016-09-01,,Primaire,4,False,True,False
+SYN0542,Karim Mejri,2023-03-13,,Maternelle,1,False,True,True
+SYN0543,Marwen Bouazizi,2023-07-31,,Maternelle,1,False,True,False
+SYN0544,Amine Ben Mansour,2009-09-04,,Lycee,1,False,True,True
+SYN0545,Hichem Oueslati,2013-06-20,,College,1,False,True,False
+SYN0545,Samia Oueslati,2015-09-09,,Primaire,2,False,True,False
+SYN0547,Rahma Bouslama,2003-06-01,Employe,Universitaire,1,False,False,True
+SYN0547,Mokhtar Bouslama,2005-12-15,,Termine,2,False,True,False
+SYN0547,Dorra Bouslama,2018-11-01,,Primaire,3,False,True,True
+SYN0547,Emna Bouslama,2022-08-17,,Maternelle,4,False,True,False
+SYN0548,Khaled Ferchichi,2014-08-10,,College,1,False,True,True
+SYN0548,Bilel Ferchichi,2019-05-21,,Primaire,2,False,True,True
+SYN0548,Lotfi Ferchichi,2025-06-11,,Non scolarise,3,False,True,True
+SYN0549,Ali Zayani,2010-06-23,,Lycee,1,False,True,True
+SYN0549,Bilel Zayani,2013-01-11,,College,2,False,True,False
+SYN0549,Hichem Zayani,2023-11-25,,Maternelle,3,False,True,True
+SYN0550,Cyrine Maaloul,2018-09-12,,Primaire,1,False,True,False
+SYN0551,Mariem Ben Ali,2009-02-01,,Lycee,1,False,True,True
+SYN0554,Olfa Kefi,2024-05-05,,Non scolarise,1,False,True,True
+SYN0558,Nizar Hammami,2010-05-15,,Lycee,1,False,True,True
+SYN0558,Olfa Hammami,2010-12-10,,Lycee,2,False,True,True
+SYN0558,Hichem Hammami,2013-12-25,,College,3,False,True,False
+SYN0558,Fatma Hammami,2016-10-12,,Primaire,4,False,True,True
+SYN0560,Aya Brahmi,2014-04-07,,College,1,False,True,True
+SYN0560,Sarra Brahmi,2017-06-29,,Primaire,2,False,True,True
+SYN0560,Khawla Brahmi,2026-10-08,,Non scolarise,3,False,True,True
+SYN0561,Ons Belhadj,2012-07-29,,College,1,False,True,False
+SYN0561,Mouna Belhadj,2016-09-08,,Primaire,2,False,True,True
+SYN0561,Bilel Belhadj,2025-01-14,,Non scolarise,3,False,True,True
+SYN0562,Ahmed Maaloul,2023-02-02,,Maternelle,1,False,True,True
+SYN0564,Mouna Bouslama,2023-01-28,,Maternelle,1,False,True,True
+SYN0565,Ghassen Zouari,2023-05-19,,Maternelle,1,False,True,False
+SYN0569,Khaled Ben Youssef,2011-02-15,,Lycee,1,False,True,True
+SYN0573,Bilel Tlili,2009-08-26,,Lycee,1,False,True,False
+SYN0573,Ahmed Tlili,2011-05-29,,Lycee,2,False,True,False
+SYN0573,Karim Tlili,2020-12-12,,Maternelle,3,False,True,True
+SYN0574,Mehdi Hamdi,2005-08-21,,Universitaire,1,False,False,True
+SYN0574,Maher Hamdi,2016-07-24,,Primaire,2,False,True,True
+SYN0577,Mouna Bouslama,2014-02-24,,College,1,False,True,False
+SYN0577,Khaled Bouslama,2022-01-04,,Maternelle,2,False,True,True
+SYN0581,Sarra Belhadj,2014-04-25,,College,1,False,True,False
+SYN0581,Rim Belhadj,2024-12-07,,Non scolarise,2,False,True,False
+SYN0584,Bilel Bouazizi,2021-02-16,,Maternelle,1,False,True,True
+SYN0585,Aya Khelifi,2006-04-13,,Universitaire,1,False,True,True
+SYN0585,Samia Khelifi,2006-06-13,,Universitaire,2,False,True,False
+SYN0585,Imen Khelifi,2014-12-19,,Primaire,3,False,True,False
+SYN0585,Souad Khelifi,2024-12-22,,Non scolarise,4,True,True,False
+SYN0588,Ons Jebali,2020-05-09,,Primaire,1,False,True,False
+SYN0588,Sarra Jebali,2022-05-22,,Maternelle,2,False,True,True
+SYN0588,Aymen Jebali,2024-11-16,,Non scolarise,3,False,True,True
+SYN0589,Habib Lahmar,2019-10-25,,Primaire,1,False,True,True
+SYN0590,Oussama Nasri,2008-09-12,,Lycee,1,False,True,False
+SYN0590,Fatma Nasri,2019-10-26,,Primaire,2,False,True,True
+SYN0591,Dorra Brahmi,2013-01-27,,College,1,False,True,False
+SYN0591,Olfa Brahmi,2022-04-25,,Maternelle,2,False,True,False
+SYN0591,Mehdi Brahmi,2023-09-01,,Maternelle,3,False,True,False
+SYN0591,Mouna Brahmi,2026-10-31,,Non scolarise,4,False,True,False
+SYN0592,Khawla Saidi,2025-03-16,,Non scolarise,1,True,True,True
+SYN0594,Mouna Chaouch,2010-05-08,,Lycee,1,False,True,False
+SYN0594,Khaled Chaouch,2014-01-19,,College,2,False,True,True
+SYN0594,Mehdi Chaouch,2018-09-18,,Primaire,3,False,True,True
+SYN0594,Samia Chaouch,2020-11-04,,Primaire,4,False,True,False
+SYN0594,Aya Chaouch,2026-09-07,,Non scolarise,5,False,True,False
+SYN0595,Ahmed Haddad,2019-03-01,,Primaire,1,False,True,False
+SYN0595,Walid Haddad,2020-03-10,,Primaire,2,False,True,False
+SYN0596,Marwen Ayari,2010-03-12,,Lycee,1,False,True,True
+SYN0596,Meriem Ayari,2022-02-15,,Maternelle,2,False,True,False
+SYN0596,Sarra Ayari,2024-02-19,,Non scolarise,3,False,True,True
+SYN0596,Maher Ayari,2026-03-05,,Non scolarise,4,False,True,True
+SYN0597,Maher Ben Ali,2010-11-02,,Lycee,1,False,True,True
+SYN0597,Nizar Ben Ali,2014-06-13,,College,2,False,True,True
+SYN0597,Ahmed Ben Ali,2015-12-07,,Primaire,3,False,True,False
+SYN0598,Walid Mabrouk,2006-08-07,,Universitaire,1,False,True,False
+SYN0598,Mariem Mabrouk,2019-09-17,,Primaire,2,False,True,False
+SYN0600,Nabil Ben Salah,2018-07-19,,Primaire,1,False,True,True
+SYN0600,Olfa Ben Salah,2021-10-31,,Maternelle,2,False,True,False
+SYN0600,Khaled Ben Salah,2025-09-28,,Non scolarise,3,False,True,False
